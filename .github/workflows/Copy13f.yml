@@ -1,0 +1,30 @@
+name: Copy a pro (SEC filings)
+
+on:
+  schedule:
+    # Every day at about 5:30 AM New York time. New 13F filings come every 3 months.
+    - cron: "30 10 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Read the latest filings
+        run: python copy13f.py
+        env:
+          SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
+      - name: Save to the repo if anything changed
+        run: |
+          git config user.name "goldminebot"
+          git config user.email "goldminebot@users.noreply.github.com"
+          git add data/copy.json
+          git diff --cached --quiet || (git commit -m "Update Copy a pro data" && git push)
