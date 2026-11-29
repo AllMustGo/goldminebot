@@ -1,0 +1,336 @@
+{
+ "updated": "2026-11-29 22:41 UTC",
+ "pilots": {
+  "buffett": {
+   "name": "Warren Buffett",
+   "fund": "Berkshire Hathaway",
+   "cik": "1067983",
+   "filings": [
+    {
+     "acc": "0001193125-26-463399",
+     "filed": "2026-11-16",
+     "period": "2026-09-30",
+     "holdings": [
+      {
+       "sym": "AAPL",
+       "name": "APPLE INC",
+       "w": 0.249514
+      },
+      {
+       "sym": "AXP",
+       "name": "AMERICAN EXPRESS CO",
+       "w": 0.151563
+      },
+      {
+       "sym": "KO",
+       "name": "COCA COLA CO",
+       "w": 0.11319
+      },
+      {
+       "sym": "GOOGL",
+       "name": "ALPHABET INC",
+       "w": 0.089122
+      },
+      {
+       "sym": "BAC",
+       "name": "BANK OF AMER CORP",
+       "w": 0.081567
+      },
+      {
+       "sym": "CVX",
+       "name": "CHEVRON CORPORATION",
+       "w": 0.056642
+      },
+      {
+       "sym": "OXY",
+       "name": "OCCIDENTAL PETE CORP",
+       "w": 0.048181
+      },
+      {
+       "sym": "MCO",
+       "name": "MOODYS CORP",
+       "w": 0.036829
+      },
+      {
+       "sym": "GOOG",
+       "name": "ALPHABET INC",
+       "w": 0.030455
+      },
+      {
+       "sym": "KHC",
+       "name": "KRAFT HEINZ CO",
+       "w": 0.024321
+      },
+      {
+       "sym": "DAL",
+       "name": "DELTA AIR LINES INC",
+       "w": 0.017683
+      },
+      {
+       "sym": "DVA",
+       "name": "DAVITA INC",
+       "w": 0.016502
+      },
+      {
+       "sym": "SIRI",
+       "name": "SIRIUSXM HOLDINGS INC",
+       "w": 0.010618
+      },
+      {
+       "sym": "LEN",
+       "name": "LENNAR CORP",
+       "w": 0.006983
+      },
+      {
+       "sym": "KR",
+       "name": "KROGER CO",
+       "w": 0.006745
+      },
+      {
+       "sym": "VRSN",
+       "name": "VERISIGN INC",
+       "w": 0.00549
+      },
+      {
+       "sym": "LLYVK",
+       "name": "LIBERTY LIVE HOLDINGS INC",
+       "w": 0.003385
+      },
+      {
+       "sym": "ALLY",
+       "name": "ALLY FINL INC",
+       "w": 0.003339
+      },
+      {
+       "sym": "NYT",
+       "name": "NEW YORK TIMES CO MTN BE",
+       "w": 0.003288
+      },
+      {
+       "sym": "LLYVA",
+       "name": "LIBERTY LIVE HOLDINGS INC",
+       "w": 0.001551
+      },
+      {
+       "sym": "NUE",
+       "name": "NUCOR CORP",
+       "w": 0.001215
+      },
+      {
+       "sym": "LPX",
+       "name": "LOUISIANA PAC CORP",
+       "w": 0.001202
+      },
+      {
+       "sym": "COF",
+       "name": "CAPITAL ONE FINL CORP",
+       "w": 0.00073
+      },
+      {
+       "sym": "M",
+       "name": "MACYS INC",
+       "w": 0.000564
+      },
+      {
+       "sym": "NVR",
+       "name": "NVR INC",
+       "w": 0.000225
+      },
+      {
+       "sym": "LEN.B",
+       "name": "LENNAR CORP",
+       "w": 0.000145
+      },
+      {
+       "sym": "JEF",
+       "name": "JEFFERIES FINANCIAL GROUP IN",
+       "w": 6.5e-05
+      },
+      {
+       "sym": "DHI",
+       "name": "D R HORTON INC",
+       "w": 2e-06
+      }
+     ]
+    },
+    {
+     "acc": "0001193125-26-352200",
+     "filed": "2026-08-14",
+     "period": "2026-06-30",
+     "holdings": [
+      {
+       "sym": "AAPL",
+       "name": "APPLE INC",
+       "w": 0.220383
+      },
+      {
+       "sym": "AXP",
+       "name": "AMERICAN EXPRESS CO",
+       "w": 0.171367
+      },
+      {
+       "sym": "KO",
+       "name": "COCA COLA CO",
+       "w": 0.10863
+      },
+      {
+       "sym": "GOOGL",
+       "name": "ALPHABET INC",
+       "w": 0.094093
+      },
+      {
+       "sym": "BAC",
+       "name": "BANK OF AMER CORP",
+       "w": 0.092042
+      },
+      {
+       "sym": "CVX",
+       "name": "CHEVRON CORPORATION",
+       "w": 0.046737
+      },
+      {
+       "sym": "OXY",
+       "name": "OCCIDENTAL PETE CORP",
+       "w": 0.043001
+      },
+      {
+       "sym": "MCO",
+       "name": "MOODYS CORP",
+       "w": 0.037338
+      },
+      {
+       "sym": "GOOG",
+       "name": "ALPHABET INC",
+       "w": 0.032102
+      },
+      {
+       "sym": "KHC",
+       "name": "KRAFT HEINZ CO",
+       "w": 0.025702
+      },
+      {
+       "sym": "DVA",
+       "name": "DAVITA INC",
+       "w": 0.021471
+      },
+      {
+       "sym": "DAL",
+       "name": "DELTA AIR LINES INC",
+       "w": 0.01794
+      },
+      {
+       "sym": "SIRI",
+       "name": "SIRIUSXM HOLDINGS INC",
+       "w": 0.01232
+      },
+      {
+       "sym": "VRSN",
+       "name": "VERISIGN INC",
+       "w": 0.007557
+      },
+      {
+       "sym": "KR",
+       "name": "KROGER CO",
+       "w": 0.007237
+      },
+      {
+       "sym": "ALLY",
+       "name": "ALLY FINL INC",
+       "w": 0.004146
+      },
+      {
+       "sym": "LEN",
+       "name": "LENNAR CORP",
+       "w": 0.003965
+      },
+      {
+       "sym": "LLYVK",
+       "name": "LIBERTY LIVE HOLDINGS INC",
+       "w": 0.003737
+      },
+      {
+       "sym": "NYT",
+       "name": "NEW YORK TIMES CO MTN BE",
+       "w": 0.003671
+      },
+      {
+       "sym": "COF",
+       "name": "CAPITAL ONE FINL CORP",
+       "w": 0.002011
+      },
+      {
+       "sym": "LLYVA",
+       "name": "LIBERTY LIVE HOLDINGS INC",
+       "w": 0.001687
+      },
+      {
+       "sym": "LPX",
+       "name": "LOUISIANA PAC CORP",
+       "w": 0.001489
+      },
+      {
+       "sym": "NUE",
+       "name": "NUCOR CORP",
+       "w": 0.001383
+      },
+      {
+       "sym": "M",
+       "name": "MACYS INC",
+       "w": 0.000578
+      },
+      {
+       "sym": "NVR",
+       "name": "NVR INC",
+       "w": 0.000253
+      },
+      {
+       "sym": "LEN.B",
+       "name": "LENNAR CORP",
+       "w": 8.8e-05
+      },
+      {
+       "sym": "JEF",
+       "name": "JEFFERIES FINANCIAL GROUP IN",
+       "w": 7.2e-05
+      },
+      {
+       "sym": "DHI",
+       "name": "D R HORTON INC",
+       "w": 2e-06
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "cusips": {
+  "037833100": "AAPL",
+  "025816109": "AXP",
+  "191216100": "KO",
+  "02079K305": "GOOGL",
+  "060505104": "BAC",
+  "166764100": "CVX",
+  "674599105": "OXY",
+  "615369105": "MCO",
+  "02079K107": "GOOG",
+  "500754106": "KHC",
+  "247361702": "DAL",
+  "23918K108": "DVA",
+  "829933100": "SIRI",
+  "526057104": "LEN",
+  "501044101": "KR",
+  "92343E102": "VRSN",
+  "530909308": "LLYVK",
+  "02005N100": "ALLY",
+  "650111107": "NYT",
+  "530909100": "LLYVA",
+  "670346105": "NUE",
+  "546347105": "LPX",
+  "14040H105": "COF",
+  "55616P104": "M",
+  "62944T105": "NVR",
+  "526057302": "LEN.B",
+  "47233W109": "JEF",
+  "23331A109": "DHI"
+ }
+}
