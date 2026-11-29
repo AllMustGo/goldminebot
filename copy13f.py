@@ -14,12 +14,15 @@ import os
 import re
 import sys
 import time
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 
 PILOTS = {
     "buffett": {"name": "Warren Buffett", "fund": "Berkshire Hathaway", "cik": "1067983"},
+    "lilu": {"name": "Li Lu", "fund": "Himalaya Capital", "cik": "1709323"},
+    "ackman": {"name": "Bill Ackman", "fund": "Pershing Square", "cik": "1336528"},
 }
 FILINGS_PER_PILOT = 2
 TOP_ROWS = 30          # biggest holdings to look up tickers for
@@ -79,7 +82,8 @@ def holdings_table(cik, acc):
     if not xmls:
         raise RuntimeError(f"No holdings table in filing {acc}")
     infos = [n for n in xmls if "info" in n.lower()]
-    root = ET.fromstring(sec(folder + (infos[0] if infos else xmls[0])).encode("utf-8"))
+    # Some file names have spaces (e.g. "HCI 13F Q2 2025 13fhciq225.xml"), so encode them for the web address
+    root = ET.fromstring(sec(folder + urllib.parse.quote(infos[0] if infos else xmls[0])).encode("utf-8"))
 
     by = {}
     for t in root:
