@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 22:41 UTC",
+ "updated": "2026-11-29 23:18 UTC",
  "pilots": {
   "buffett": {
    "name": "Warren Buffett",
@@ -301,6 +301,238 @@
      ]
     }
    ]
+  },
+  "lilu": {
+   "name": "Li Lu",
+   "fund": "Himalaya Capital",
+   "cik": "1709323",
+   "filings": [
+    {
+     "acc": "0002043585-26-000030",
+     "filed": "2026-11-16",
+     "period": "2026-09-30",
+     "holdings": [
+      {
+       "sym": "PDD",
+       "name": "PDD HOLDINGS INC",
+       "w": 0.242411
+      },
+      {
+       "sym": "GOOGL",
+       "name": "ALPHABET INC",
+       "w": 0.23142
+      },
+      {
+       "sym": "GOOG",
+       "name": "ALPHABET INC",
+       "w": 0.220884
+      },
+      {
+       "sym": "BRK.B",
+       "name": "BERKSHIRE HATHAWAY INC DEL",
+       "w": 0.145947
+      },
+      {
+       "sym": "EWBC",
+       "name": "EAST WEST BANCORP INC",
+       "w": 0.09099
+      },
+      {
+       "sym": "TME",
+       "name": "TENCENT MUSIC ENTERTAINM",
+       "w": 0.031088
+      },
+      {
+       "sym": "CROX",
+       "name": "CROCS INC",
+       "w": 0.02752
+      },
+      {
+       "sym": "AAPL",
+       "name": "APPLE INC",
+       "w": 0.00974
+      }
+     ]
+    },
+    {
+     "acc": "0002043585-26-000022",
+     "filed": "2026-08-14",
+     "period": "2026-06-30",
+     "holdings": [
+      {
+       "sym": "GOOGL",
+       "name": "ALPHABET INC",
+       "w": 0.245455
+      },
+      {
+       "sym": "GOOG",
+       "name": "ALPHABET INC",
+       "w": 0.233901
+      },
+      {
+       "sym": "PDD",
+       "name": "PDD HOLDINGS INC",
+       "w": 0.221679
+      },
+      {
+       "sym": "BRK.B",
+       "name": "BERKSHIRE HATHAWAY INC DEL",
+       "w": 0.149771
+      },
+      {
+       "sym": "EWBC",
+       "name": "EAST WEST BANCORP INC",
+       "w": 0.096788
+      },
+      {
+       "sym": "CROX",
+       "name": "CROCS INC",
+       "w": 0.028901
+      },
+      {
+       "sym": "TME",
+       "name": "TENCENT MUSIC ENTERTAINM",
+       "w": 0.014862
+      },
+      {
+       "sym": "AAPL",
+       "name": "APPLE INC",
+       "w": 0.008643
+      }
+     ]
+    }
+   ]
+  },
+  "ackman": {
+   "name": "Bill Ackman",
+   "fund": "Pershing Square",
+   "cik": "1336528",
+   "filings": [
+    {
+     "acc": "0001172661-26-002336",
+     "filed": "2026-05-15",
+     "period": "2026-03-31",
+     "holdings": [
+      {
+       "sym": "BN",
+       "name": "BROOKFIELD CORP",
+       "w": 0.176163
+      },
+      {
+       "sym": "AMZN",
+       "name": "AMAZON COM INC",
+       "w": 0.173914
+      },
+      {
+       "sym": "UBER",
+       "name": "UBER TECHNOLOGIES INC",
+       "w": 0.15713
+      },
+      {
+       "sym": "MSFT",
+       "name": "MICROSOFT CORP",
+       "w": 0.152612
+      },
+      {
+       "sym": "QSR",
+       "name": "RESTAURANT BRANDS INTL INC",
+       "w": 0.122026
+      },
+      {
+       "sym": "META",
+       "name": "META PLATFORMS INC",
+       "w": 0.111005
+      },
+      {
+       "sym": "HHH",
+       "name": "HOWARD HUGHES HOLDINGS INC",
+       "w": 0.086959
+      },
+      {
+       "sym": "SEG",
+       "name": "SEAPORT ENTMT GROUP INC",
+       "w": 0.007868
+      },
+      {
+       "sym": "GOOG",
+       "name": "ALPHABET INC",
+       "w": 0.00652
+      },
+      {
+       "sym": "HTZ",
+       "name": "HERTZ GLOBAL HLDGS INC",
+       "w": 0.005123
+      },
+      {
+       "sym": "GOOGL",
+       "name": "ALPHABET INC",
+       "w": 0.000679
+      }
+     ]
+    },
+    {
+     "acc": "0001172661-26-001091",
+     "filed": "2026-02-17",
+     "period": "2025-12-31",
+     "holdings": [
+      {
+       "sym": "BN",
+       "name": "BROOKFIELD CORP",
+       "w": 0.18148
+      },
+      {
+       "sym": "UBER",
+       "name": "UBER TECHNOLOGIES INC",
+       "w": 0.158969
+      },
+      {
+       "sym": "AMZN",
+       "name": "AMAZON COM INC",
+       "w": 0.14283
+      },
+      {
+       "sym": "GOOG",
+       "name": "ALPHABET INC",
+       "w": 0.124574
+      },
+      {
+       "sym": "META",
+       "name": "META PLATFORMS INC",
+       "w": 0.113662
+      },
+      {
+       "sym": "QSR",
+       "name": "RESTAURANT BRANDS INTL INC",
+       "w": 0.100485
+      },
+      {
+       "sym": "HHH",
+       "name": "HOWARD HUGHES HOLDINGS INC",
+       "w": 0.096854
+      },
+      {
+       "sym": "HLT",
+       "name": "HILTON WORLDWIDE HLDGS INC",
+       "w": 0.056031
+      },
+      {
+       "sym": "GOOGL",
+       "name": "ALPHABET INC",
+       "w": 0.013674
+      },
+      {
+       "sym": "SEG",
+       "name": "SEAPORT ENTMT GROUP INC",
+       "w": 0.006397
+      },
+      {
+       "sym": "HTZ",
+       "name": "HERTZ GLOBAL HLDGS INC",
+       "w": 0.005045
+      }
+     ]
+    }
+   ]
   }
  },
  "cusips": {
@@ -331,6 +563,21 @@
   "62944T105": "NVR",
   "526057302": "LEN.B",
   "47233W109": "JEF",
-  "23331A109": "DHI"
+  "23331A109": "DHI",
+  "722304102": "PDD",
+  "084670702": "BRK.B",
+  "27579R104": "EWBC",
+  "88034P109": "TME",
+  "227046109": "CROX",
+  "11271J107": "BN",
+  "023135106": "AMZN",
+  "90353T100": "UBER",
+  "594918104": "MSFT",
+  "76131D103": "QSR",
+  "30303M102": "META",
+  "44267T102": "HHH",
+  "812215200": "SEG",
+  "42806J700": "HTZ",
+  "43300A203": "HLT"
  }
 }
