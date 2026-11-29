@@ -22,7 +22,8 @@ from datetime import datetime, timezone
 PILOTS = {
     "buffett": {"name": "Warren Buffett", "fund": "Berkshire Hathaway", "cik": "1067983"},
     "lilu": {"name": "Li Lu", "fund": "Himalaya Capital", "cik": "1709323"},
-    "ackman": {"name": "Bill Ackman", "fund": "Pershing Square", "cik": "1336528"},
+    # Since Pershing Square Inc. went public (2026), its 13F is filed under a new SEC number; keep the old one too
+    "ackman": {"name": "Bill Ackman", "fund": "Pershing Square", "cik": "2026053", "more_ciks": ["1336528"]},
 }
 FILINGS_PER_PILOT = 2
 TOP_ROWS = 30          # biggest holdings to look up tickers for
@@ -50,17 +51,21 @@ def sec(url):
     return get(url, SEC_HEADERS)
 
 
-def filings(cik, n):
-    pad = cik.zfill(10)
-    d = json.loads(sec(f"https://data.sec.gov/submissions/CIK{pad}.json"))
-    rec = d.get("filings", {}).get("recent", {})
+def filings(ciks, n):
+    """Newest n 13F-HR filings across one or more SEC numbers (newest first)."""
     out = []
-    for i, form in enumerate(rec.get("form", [])):
-        if form == "13F-HR":
-            out.append({"acc": rec["accessionNumber"][i], "filed": rec["filingDate"][i], "period": rec["reportDate"][i]})
-            if len(out) >= n:
-                break
-    return out
+    for cik in ciks:
+        d = json.loads(sec(f"https://data.sec.gov/submissions/CIK{cik.zfill(10)}.json"))
+        rec = d.get("filings", {}).get("recent", {})
+        found = 0
+        for i, form in enumerate(rec.get("form", [])):
+            if form == "13F-HR":
+                out.append({"acc": rec["accessionNumber"][i], "filed": rec["filingDate"][i], "period": rec["reportDate"][i], "cik": cik})
+                found += 1
+                if found >= n:
+                    break
+    out.sort(key=lambda f: f["filed"], reverse=True)
+    return out[:n]
 
 
 def local(tag):
@@ -150,9 +155,9 @@ def main():
 
     for pid, p in PILOTS.items():
         try:
-            fl = filings(p["cik"], FILINGS_PER_PILOT)
+            fl = filings([p["cik"]] + p.get("more_ciks", []), FILINGS_PER_PILOT)
             for f in fl:
-                rows = holdings_table(p["cik"], f["acc"])
+                rows = holdings_table(f["cik"], f["acc"])
                 total = sum(r["value"] for r in rows) or 1
                 top = rows[:TOP_ROWS]
                 tickers(top, known)
@@ -161,7 +166,7 @@ def main():
                     for r in top if r["cusip"] in known
                 ]
                 print(f"{pid} {f['filed']}: {len(rows)} stocks, {len(f['holdings'])} with tickers")
-            result["pilots"][pid] = dict(p, filings=fl)
+            result["pilots"][pid] = {"name": p["name"], "fund": p["fund"], "cik": p["cik"], "filings": fl}
         except Exception as e:  # noqa: BLE001
             print(f"{pid} failed: {e}")
             if pid in old.get("pilots", {}):
