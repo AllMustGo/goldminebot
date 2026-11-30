@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 23:18 UTC",
+ "updated": "2026-11-30 23:31 UTC",
  "pilots": {
   "buffett": {
    "name": "Warren Buffett",
@@ -10,6 +10,7 @@
      "acc": "0001193125-26-463399",
      "filed": "2026-11-16",
      "period": "2026-09-30",
+     "cik": "1067983",
      "holdings": [
       {
        "sym": "AAPL",
@@ -157,6 +158,7 @@
      "acc": "0001193125-26-352200",
      "filed": "2026-08-14",
      "period": "2026-06-30",
+     "cik": "1067983",
      "holdings": [
       {
        "sym": "AAPL",
@@ -300,7 +302,8 @@
       }
      ]
     }
-   ]
+   ],
+   "added": false
   },
   "lilu": {
    "name": "Li Lu",
@@ -311,6 +314,7 @@
      "acc": "0002043585-26-000030",
      "filed": "2026-11-16",
      "period": "2026-09-30",
+     "cik": "1709323",
      "holdings": [
       {
        "sym": "PDD",
@@ -358,6 +362,7 @@
      "acc": "0002043585-26-000022",
      "filed": "2026-08-14",
      "period": "2026-06-30",
+     "cik": "1709323",
      "holdings": [
       {
        "sym": "GOOGL",
@@ -401,138 +406,182 @@
       }
      ]
     }
-   ]
+   ],
+   "added": false
   },
   "ackman": {
    "name": "Bill Ackman",
    "fund": "Pershing Square",
-   "cik": "1336528",
+   "cik": "2026053",
    "filings": [
     {
-     "acc": "0001172661-26-002336",
-     "filed": "2026-05-15",
-     "period": "2026-03-31",
+     "acc": "0001172661-26-005427",
+     "filed": "2026-11-16",
+     "period": "2026-09-30",
+     "cik": "2026053",
      "holdings": [
       {
-       "sym": "BN",
-       "name": "BROOKFIELD CORP",
-       "w": 0.176163
-      },
-      {
-       "sym": "AMZN",
-       "name": "AMAZON COM INC",
-       "w": 0.173914
+       "sym": "PS",
+       "name": "PERSHING SQUARE INC",
+       "w": 0.334751
       },
       {
        "sym": "UBER",
        "name": "UBER TECHNOLOGIES INC",
-       "w": 0.15713
+       "w": 0.076233
+      },
+      {
+       "sym": "AMZN",
+       "name": "AMAZON COM INC",
+       "w": 0.068813
       },
       {
        "sym": "MSFT",
        "name": "MICROSOFT CORP",
-       "w": 0.152612
-      },
-      {
-       "sym": "QSR",
-       "name": "RESTAURANT BRANDS INTL INC",
-       "w": 0.122026
+       "w": 0.067697
       },
       {
        "sym": "META",
        "name": "META PLATFORMS INC",
-       "w": 0.111005
+       "w": 0.066717
       },
       {
        "sym": "HHH",
        "name": "HOWARD HUGHES HOLDINGS INC",
-       "w": 0.086959
+       "w": 0.066581
+      },
+      {
+       "sym": "BN",
+       "name": "BROOKFIELD CORP",
+       "w": 0.060771
+      },
+      {
+       "sym": "QSR",
+       "name": "RESTAURANT BRANDS INTL INC",
+       "w": 0.050793
+      },
+      {
+       "sym": "NFLX",
+       "name": "NETFLIX INC.",
+       "w": 0.034823
+      },
+      {
+       "sym": "MA",
+       "name": "MASTERCARD INCORPORATED",
+       "w": 0.033816
+      },
+      {
+       "sym": "V",
+       "name": "VISA INC",
+       "w": 0.033495
+      },
+      {
+       "sym": "SPGI",
+       "name": "S&P GLOBAL INC",
+       "w": 0.033215
+      },
+      {
+       "sym": "ICE",
+       "name": "INTERCONTINENTAL EXCHANGE IN",
+       "w": 0.032759
+      },
+      {
+       "sym": "ALC",
+       "name": "ALCON AG",
+       "w": 0.030983
+      },
+      {
+       "sym": "PSUS",
+       "name": "PERSHING SQUARE USA LTD",
+       "w": 0.004819
       },
       {
        "sym": "SEG",
        "name": "SEAPORT ENTMT GROUP INC",
-       "w": 0.007868
-      },
-      {
-       "sym": "GOOG",
-       "name": "ALPHABET INC",
-       "w": 0.00652
-      },
-      {
-       "sym": "HTZ",
-       "name": "HERTZ GLOBAL HLDGS INC",
-       "w": 0.005123
-      },
-      {
-       "sym": "GOOGL",
-       "name": "ALPHABET INC",
-       "w": 0.000679
+       "w": 0.003734
       }
      ]
     },
     {
-     "acc": "0001172661-26-001091",
-     "filed": "2026-02-17",
-     "period": "2025-12-31",
+     "acc": "0001172661-26-003790",
+     "filed": "2026-08-14",
+     "period": "2026-06-30",
+     "cik": "2026053",
      "holdings": [
-      {
-       "sym": "BN",
-       "name": "BROOKFIELD CORP",
-       "w": 0.18148
-      },
       {
        "sym": "UBER",
        "name": "UBER TECHNOLOGIES INC",
-       "w": 0.158969
+       "w": 0.127248
+      },
+      {
+       "sym": "BN",
+       "name": "BROOKFIELD CORP",
+       "w": 0.125766
+      },
+      {
+       "sym": "MSFT",
+       "name": "MICROSOFT CORP",
+       "w": 0.118939
       },
       {
        "sym": "AMZN",
        "name": "AMAZON COM INC",
-       "w": 0.14283
-      },
-      {
-       "sym": "GOOG",
-       "name": "ALPHABET INC",
-       "w": 0.124574
-      },
-      {
-       "sym": "META",
-       "name": "META PLATFORMS INC",
-       "w": 0.113662
-      },
-      {
-       "sym": "QSR",
-       "name": "RESTAURANT BRANDS INTL INC",
-       "w": 0.100485
+       "w": 0.104857
       },
       {
        "sym": "HHH",
        "name": "HOWARD HUGHES HOLDINGS INC",
-       "w": 0.096854
+       "w": 0.10229
       },
       {
-       "sym": "HLT",
-       "name": "HILTON WORLDWIDE HLDGS INC",
-       "w": 0.056031
+       "sym": "QSR",
+       "name": "RESTAURANT BRANDS INTL INC",
+       "w": 0.096185
       },
       {
-       "sym": "GOOGL",
-       "name": "ALPHABET INC",
-       "w": 0.013674
+       "sym": "META",
+       "name": "META PLATFORMS INC",
+       "w": 0.092486
+      },
+      {
+       "sym": "V",
+       "name": "VISA INC",
+       "w": 0.057643
+      },
+      {
+       "sym": "MA",
+       "name": "MASTERCARD INCORPORATED",
+       "w": 0.056059
+      },
+      {
+       "sym": "SPGI",
+       "name": "S&P GLOBAL INC",
+       "w": 0.054254
+      },
+      {
+       "sym": "NFLX",
+       "name": "NETFLIX INC.",
+       "w": 0.047983
+      },
+      {
+       "sym": "PSUS",
+       "name": "PERSHING SQUARE USA LTD",
+       "w": 0.007681
       },
       {
        "sym": "SEG",
        "name": "SEAPORT ENTMT GROUP INC",
-       "w": 0.006397
+       "w": 0.006865
       },
       {
        "sym": "HTZ",
        "name": "HERTZ GLOBAL HLDGS INC",
-       "w": 0.005045
+       "w": 0.001744
       }
      ]
     }
-   ]
+   ],
+   "added": false
   }
  },
  "cusips": {
@@ -578,6 +627,15 @@
   "44267T102": "HHH",
   "812215200": "SEG",
   "42806J700": "HTZ",
-  "43300A203": "HLT"
- }
+  "43300A203": "HLT",
+  "71531U102": "PS",
+  "64110L106": "NFLX",
+  "57636Q104": "MA",
+  "92826C839": "V",
+  "78409V104": "SPGI",
+  "45866F104": "ICE",
+  "71531T105": "PSUS",
+  "H01301128": "ALC"
+ },
+ "extras": {}
 }
