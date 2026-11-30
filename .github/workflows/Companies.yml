@@ -1,0 +1,35 @@
+name: All companies list
+
+on:
+  schedule:
+    # Sundays at about 6 AM New York time
+    - cron: "0 11 * * 0"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: companies
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Build the list
+        run: python companies.py
+        env:
+          SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
+      - name: Save to the repo if anything changed
+        if: always()
+        run: |
+          git config user.name "goldminebot"
+          git config user.email "goldminebot@users.noreply.github.com"
+          git add data/companies.csv data/companies_cache.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "Update companies list" && git pull --rebase -X theirs origin main && git push)
