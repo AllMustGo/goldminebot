@@ -17,7 +17,7 @@ concurrency:
 jobs:
   fetch:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
@@ -27,9 +27,12 @@ jobs:
         run: python copy13f.py
         env:
           SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
+          # Same secrets the trading bot uses: lets this job read the investors and stocks you added in the app
+          SHEET_WEBHOOK_URL: ${{ secrets.SHEET_WEBHOOK_URL }}
+          SHEET_TOKEN: ${{ secrets.SHEET_TOKEN }}
       - name: Save to the repo if anything changed
         run: |
           git config user.name "goldminebot"
           git config user.email "goldminebot@users.noreply.github.com"
-          git add data/copy.json
+          git add data/copy.json data/insiders.json
           git diff --cached --quiet || (git commit -m "Update Copy a pro data" && git pull --rebase -X theirs origin main && git push)
