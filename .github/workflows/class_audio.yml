@@ -1,0 +1,27 @@
+name: Daily class audio
+
+on:
+  schedule:
+    # About 6:45 AM New York time in winter (7:45 AM in summer), so it's in your email before 8.
+    - cron: "45 11 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: class-audio
+  cancel-in-progress: false
+
+jobs:
+  audio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install requests edge-tts
+      - name: Make and send today's class
+        run: python class_audio.py
+        env:
+          SHEET_WEBHOOK_URL: ${{ secrets.SHEET_WEBHOOK_URL }}
+          SHEET_TOKEN: ${{ secrets.SHEET_TOKEN }}
