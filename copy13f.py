@@ -28,7 +28,8 @@ PILOTS = {
     "buffett": {"name": "Warren Buffett", "fund": "Berkshire Hathaway", "cik": "1067983"},
     "lilu": {"name": "Li Lu", "fund": "Himalaya Capital", "cik": "1709323"},
     # Since Pershing Square Inc. went public (2026), its 13F is filed under a new SEC number; keep the old one too
-    "ackman": {"name": "Bill Ackman", "fund": "Pershing Square", "cik": "2026053", "more_ciks": ["1336528"]},
+    # skip: Pershing Square's own shares (PS, PSUS) aren't an investment idea to copy
+    "ackman": {"name": "Bill Ackman", "fund": "Pershing Square", "cik": "2026053", "more_ciks": ["1336528"], "skip": ["PS", "PSUS"]},
 }
 FILINGS_PER_PILOT = 2
 TOP_ROWS = 30          # biggest holdings to look up tickers for
@@ -232,12 +233,14 @@ def pilot_data(p, known):
         if not rows:
             print(f"  skipping {f['filed']} filing {f['acc']}: no stocks listed")
             continue
-        total = sum(r["value"] for r in rows) or 1
         top = rows[:TOP_ROWS]
         tickers(top, known)
+        skip = set(p.get("skip", []))
+        rows = [r for r in rows if known.get(r["cusip"]) not in skip]
+        total = sum(r["value"] for r in rows) or 1
         f["holdings"] = [
             {"sym": known[r["cusip"]], "name": r["name"], "w": round(r["value"] / total, 6)}
-            for r in top if r["cusip"] in known
+            for r in rows[:TOP_ROWS] if r["cusip"] in known
         ]
         good.append(f)
         if len(good) >= FILINGS_PER_PILOT:
@@ -248,7 +251,12 @@ def pilot_data(p, known):
 
 
 # ---------- Insider buys (Form 4) ----------
+INSIDER_VERSION = 2  # bump to re-read everything after a fix
+
+
 def insider_buys(syms, old):
+    if old.get("v") != INSIDER_VERSION:
+        old = {}
     seen = old.get("seen", {})  # accession -> True (already read)
     buys = [b for b in old.get("buys", [])]
     since = (datetime.now(timezone.utc) - timedelta(days=INSIDER_DAYS)).strftime("%Y-%m-%d")
@@ -283,7 +291,7 @@ def insider_buys(syms, old):
     buys = [b for b in buys if b["filed"] >= since]
     buys.sort(key=lambda b: (b["filed"], b["value"]), reverse=True)
     seen = {a: True for a in list(seen)[-4000:]}
-    return {"buys": buys, "seen": seen}
+    return {"v": INSIDER_VERSION, "buys": buys, "seen": seen}
 
 
 def form4_buys(cik, acc, sym, filed):
@@ -293,6 +301,13 @@ def form4_buys(cik, acc, sym, filed):
     if not xmls:
         return []
     root = ET.fromstring(sec(folder + urllib.parse.quote(xmls[0])).encode("utf-8"))
+
+    # A company's filing list also includes Form 4s where the COMPANY bought someone else's stock
+    # (e.g. Berkshire buying more of a company it owns 10% of). Keep only insiders buying THIS company.
+    issuer = child(root, "issuer")
+    icik = (child(issuer, "issuerCik").text or "").strip().lstrip("0") if issuer is not None and child(issuer, "issuerCik") is not None else ""
+    if icik and icik != str(cik).lstrip("0"):
+        return []
 
     def find(el, path):
         cur = el
