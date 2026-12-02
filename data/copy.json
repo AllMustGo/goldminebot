@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 23:31 UTC",
+ "updated": "2026-12-02 08:10 UTC",
  "pilots": {
   "buffett": {
    "name": "Warren Buffett",
@@ -421,84 +421,74 @@
      "cik": "2026053",
      "holdings": [
       {
-       "sym": "PS",
-       "name": "PERSHING SQUARE INC",
-       "w": 0.334751
-      },
-      {
        "sym": "UBER",
        "name": "UBER TECHNOLOGIES INC",
-       "w": 0.076233
+       "w": 0.11543
       },
       {
        "sym": "AMZN",
        "name": "AMAZON COM INC",
-       "w": 0.068813
+       "w": 0.104195
       },
       {
        "sym": "MSFT",
        "name": "MICROSOFT CORP",
-       "w": 0.067697
+       "w": 0.102504
       },
       {
        "sym": "META",
        "name": "META PLATFORMS INC",
-       "w": 0.066717
+       "w": 0.10102
       },
       {
        "sym": "HHH",
        "name": "HOWARD HUGHES HOLDINGS INC",
-       "w": 0.066581
+       "w": 0.100815
       },
       {
        "sym": "BN",
        "name": "BROOKFIELD CORP",
-       "w": 0.060771
+       "w": 0.092017
       },
       {
        "sym": "QSR",
        "name": "RESTAURANT BRANDS INTL INC",
-       "w": 0.050793
+       "w": 0.07691
       },
       {
        "sym": "NFLX",
        "name": "NETFLIX INC.",
-       "w": 0.034823
+       "w": 0.052727
       },
       {
        "sym": "MA",
        "name": "MASTERCARD INCORPORATED",
-       "w": 0.033816
+       "w": 0.051202
       },
       {
        "sym": "V",
        "name": "VISA INC",
-       "w": 0.033495
+       "w": 0.050717
       },
       {
        "sym": "SPGI",
        "name": "S&P GLOBAL INC",
-       "w": 0.033215
+       "w": 0.050294
       },
       {
        "sym": "ICE",
        "name": "INTERCONTINENTAL EXCHANGE IN",
-       "w": 0.032759
+       "w": 0.049602
       },
       {
        "sym": "ALC",
        "name": "ALCON AG",
-       "w": 0.030983
-      },
-      {
-       "sym": "PSUS",
-       "name": "PERSHING SQUARE USA LTD",
-       "w": 0.004819
+       "w": 0.046914
       },
       {
        "sym": "SEG",
        "name": "SEAPORT ENTMT GROUP INC",
-       "w": 0.003734
+       "w": 0.005654
       }
      ]
     },
@@ -511,72 +501,67 @@
       {
        "sym": "UBER",
        "name": "UBER TECHNOLOGIES INC",
-       "w": 0.127248
+       "w": 0.128233
       },
       {
        "sym": "BN",
        "name": "BROOKFIELD CORP",
-       "w": 0.125766
+       "w": 0.126739
       },
       {
        "sym": "MSFT",
        "name": "MICROSOFT CORP",
-       "w": 0.118939
+       "w": 0.11986
       },
       {
        "sym": "AMZN",
        "name": "AMAZON COM INC",
-       "w": 0.104857
+       "w": 0.105668
       },
       {
        "sym": "HHH",
        "name": "HOWARD HUGHES HOLDINGS INC",
-       "w": 0.10229
+       "w": 0.103082
       },
       {
        "sym": "QSR",
        "name": "RESTAURANT BRANDS INTL INC",
-       "w": 0.096185
+       "w": 0.096929
       },
       {
        "sym": "META",
        "name": "META PLATFORMS INC",
-       "w": 0.092486
+       "w": 0.093202
       },
       {
        "sym": "V",
        "name": "VISA INC",
-       "w": 0.057643
+       "w": 0.058089
       },
       {
        "sym": "MA",
        "name": "MASTERCARD INCORPORATED",
-       "w": 0.056059
+       "w": 0.056492
       },
       {
        "sym": "SPGI",
        "name": "S&P GLOBAL INC",
-       "w": 0.054254
+       "w": 0.054674
       },
       {
        "sym": "NFLX",
        "name": "NETFLIX INC.",
-       "w": 0.047983
-      },
-      {
-       "sym": "PSUS",
-       "name": "PERSHING SQUARE USA LTD",
-       "w": 0.007681
+       "w": 0.048354
       },
       {
        "sym": "SEG",
        "name": "SEAPORT ENTMT GROUP INC",
-       "w": 0.006865
+       "w": 0.006918
       },
       {
        "sym": "HTZ",
        "name": "HERTZ GLOBAL HLDGS INC",
-       "w": 0.001744
+       "w": 0.001758
       }
      ]
     }
