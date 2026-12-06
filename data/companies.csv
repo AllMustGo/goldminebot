@@ -235,13 +235,13 @@ PRTS,"CarParts.com, Inc.",Nasdaq,Autos,Retail-Auto & Home Supply Stores,CA,13789
 ABG,ASBURY AUTOMOTIVE GROUP INC,NYSE,Autos,Retail-Auto Dealers & Gasoline Stations,GA,1144980
 AN,"AUTONATION, INC.",NYSE,Autos,Retail-Auto Dealers & Gasoline Stations,FL,350698
 CASY,CASEYS GENERAL STORES INC,Nasdaq,Autos,Retail-Auto Dealers & Gasoline Stations,IA,726958
-CMBY,Cumberland Farms Ltd,,Autos,Retail-Auto Dealers & Gasoline Stations,,2123232
 CPRT,COPART INC,Nasdaq,Autos,Retail-Auto Dealers & Gasoline Stations,TX,900075
 CRAC,Crown Reserve Acquisition Corp. I,Nasdaq,Autos,Retail-Auto Dealers & Gasoline Stations,,2070887
 CRACR,Crown Reserve Acquisition Corp. I,Nasdaq,Autos,Retail-Auto Dealers & Gasoline Stations,,2070887
 CRACU,Crown Reserve Acquisition Corp. I,Nasdaq,Autos,Retail-Auto Dealers & Gasoline Stations,,2070887
 CRACW,Crown Reserve Acquisition Corp. I,Nasdaq,Autos,Retail-Auto Dealers & Gasoline Stations,,2070887
 CRMT,AMERICAS CARMART INC,Nasdaq,Autos,Retail-Auto Dealers & Gasoline Stations,AR,799850
+CRMTQ,AMERICAS CARMART INC,,Autos,Retail-Auto Dealers & Gasoline Stations,AR,799850
 CSANY,Cosan S.A.,OTC,Autos,Retail-Auto Dealers & Gasoline Stations,Brazil,1430162
 CVNA,CARVANA CO.,NYSE,Autos,Retail-Auto Dealers & Gasoline Stations,AZ,1690820
 CWH,"Camping World Holdings, Inc.",NYSE,Autos,Retail-Auto Dealers & Gasoline Stations,IL,1669779
@@ -357,7 +357,6 @@ ASPC,ASPAC III Acquisition Corp.,Nasdaq,Blank check (SPAC),Blank Checks,Hong Kon
 ASPCR,ASPAC III Acquisition Corp.,Nasdaq,Blank check (SPAC),Blank Checks,Hong Kong,1890361
 ASPCU,ASPAC III Acquisition Corp.,Nasdaq,Blank check (SPAC),Blank Checks,Hong Kong,1890361
 ASUUF,ASPAC II Acquisition Corp.,OTC,Blank check (SPAC),Blank Checks,Hong Kong,1876716
-ATAC,Albatross Acquisition Corp,,Blank check (SPAC),Blank Checks,NY,2135163
 ATLQ,Atlantic Acquisition Corp I,Nasdaq,Blank check (SPAC),Blank Checks,NJ,2128739
 ATLQR,Atlantic Acquisition Corp I,Nasdaq,Blank check (SPAC),Blank Checks,NJ,2128739
 ATLQU,Atlantic Acquisition Corp I,Nasdaq,Blank check (SPAC),Blank Checks,NJ,2128739
@@ -546,6 +545,7 @@ EWAV,East West Ave Acquisition Corp.,Nasdaq,Blank check (SPAC),Blank Checks,NV,2
 EWAVR,East West Ave Acquisition Corp.,Nasdaq,Blank check (SPAC),Blank Checks,NV,2100704
 EWAVU,East West Ave Acquisition Corp.,Nasdaq,Blank check (SPAC),Blank Checks,NV,2100704
 FBLL,Football Manager SPAC Inc.,,Blank check (SPAC),Blank Checks,,2133939
+FBLLU,Football Manager SPAC Inc.,Nasdaq,Blank check (SPAC),Blank Checks,,2133939
 FCRS,FutureCrest Acquisition Corp.,NYSE,Blank check (SPAC),Blank Checks,NY,2074697
 FCRS.UN,FutureCrest Acquisition Corp.,NYSE,Blank check (SPAC),Blank Checks,NY,2074697
 FCRS.WT,FutureCrest Acquisition Corp.,NYSE,Blank check (SPAC),Blank Checks,NY,2074697
@@ -558,6 +558,7 @@ FDMMW,Freedom Metals Acquisition Corp.,Nasdaq,Blank check (SPAC),Blank Checks,FL
 FERA,Fifth Era Acquisition Corp I,Nasdaq,Blank check (SPAC),Blank Checks,CA,2025401
 FERAR,Fifth Era Acquisition Corp I,Nasdaq,Blank check (SPAC),Blank Checks,CA,2025401
 FERAU,Fifth Era Acquisition Corp I,Nasdaq,Blank check (SPAC),Blank Checks,CA,2025401
+FFM,Fairmount Biotech Opportunities Corp.,,Blank check (SPAC),Blank Checks,PA,2160342
 FIGX,FIGX Capital Acquisition Corp.,Nasdaq,Blank check (SPAC),Blank Checks,CA,2059033
 FIGXU,FIGX Capital Acquisition Corp.,Nasdaq,Blank check (SPAC),Blank Checks,CA,2059033
 FIGXW,FIGX Capital Acquisition Corp.,Nasdaq,Blank check (SPAC),Blank Checks,CA,2059033
@@ -600,7 +601,6 @@ GIXXU,GigCapital9 Corp.,Nasdaq,Blank check (SPAC),Blank Checks,CA,2098712
 GLED,GalaxyEdge Acquisition Corp,NYSE,Blank check (SPAC),Blank Checks,NY,2091484
 GLED.RI,GalaxyEdge Acquisition Corp,NYSE,Blank check (SPAC),Blank Checks,NY,2091484
 GLED.UN,GalaxyEdge Acquisition Corp,NYSE,Blank check (SPAC),Blank Checks,NY,2091484
-GOSC,Giant Oak Acquisition Corp,,Blank check (SPAC),Blank Checks,NY,1858939
 GPAC,General Purpose Acquisition Corp.,Nasdaq,Blank check (SPAC),Blank Checks,NY,2085408
 GPACU,General Purpose Acquisition Corp.,Nasdaq,Blank check (SPAC),Blank Checks,NY,2085408
 GPACW,General Purpose Acquisition Corp.,Nasdaq,Blank check (SPAC),Blank Checks,NY,2085408
@@ -678,9 +678,6 @@ INACU,Indigo Acquisition Corp.,Nasdaq,Blank check (SPAC),Blank Checks,FL,2063816
 INNID,"Innovaro, Inc.",OTC,Blank check (SPAC),Blank Checks,NC,1098482
 INV,"Innventure, Inc.",Nasdaq,Blank check (SPAC),Blank Checks,FL,2001557
 INVLW,"Innventure, Inc.",OTC,Blank check (SPAC),Blank Checks,FL,2001557
-IPFX,Inflection Point Acquisition Corp. VI,Nasdaq,Blank check (SPAC),Blank Checks,FL,2102041
-IPFXU,Inflection Point Acquisition Corp. VI,Nasdaq,Blank check (SPAC),Blank Checks,FL,2102041
-IPFXW,Inflection Point Acquisition Corp. VI,Nasdaq,Blank check (SPAC),Blank Checks,FL,2102041
 IPHX,Inflection Point Acquisition Corp. VIII,Nasdaq,Blank check (SPAC),Blank Checks,FL,2146310
 IPHXU,Inflection Point Acquisition Corp. VIII,Nasdaq,Blank check (SPAC),Blank Checks,FL,2146310
 IPHXW,Inflection Point Acquisition Corp. VIII,Nasdaq,Blank check (SPAC),Blank Checks,FL,2146310
@@ -963,6 +960,7 @@ RAC,Rithm Acquisition Corp.,NYSE,Blank check (SPAC),Blank Checks,NY,2047497
 RAC.UN,Rithm Acquisition Corp.,NYSE,Blank check (SPAC),Blank Checks,NY,2047497
 RAC.WT,Rithm Acquisition Corp.,NYSE,Blank check (SPAC),Blank Checks,NY,2047497
 RACD,Research Alliance Corp IV,Nasdaq,Blank check (SPAC),Blank Checks,NY,2137777
+RACV,Research Alliance Corp V,Nasdaq,Blank check (SPAC),Blank Checks,NY,2137779
 RANG,Range Capital Acquisition Corp.,Nasdaq,Blank check (SPAC),Blank Checks,NY,2035644
 RANGR,Range Capital Acquisition Corp.,Nasdaq,Blank check (SPAC),Blank Checks,NY,2035644
 RANGU,Range Capital Acquisition Corp.,Nasdaq,Blank check (SPAC),Blank Checks,NY,2035644
@@ -1054,6 +1052,7 @@ SPEGU,Silver Pegasus Acquisition Corp.,Nasdaq,Blank check (SPAC),Blank Checks,CA
 SSEA,STARRY SEA ACQUISITION CORP,Nasdaq,Blank check (SPAC),Blank Checks,,2059165
 SSEAR,STARRY SEA ACQUISITION CORP,Nasdaq,Blank check (SPAC),Blank Checks,,2059165
 SSEAU,STARRY SEA ACQUISITION CORP,Nasdaq,Blank check (SPAC),Blank Checks,,2059165
+SSEC,Spirit SPAC Europa Acquisition Corp,,Blank check (SPAC),Blank Checks,CA,2152050
 SUMA,SUMA Acquisition Corp,Nasdaq,Blank check (SPAC),Blank Checks,NV,2105838
 SUMAR,SUMA Acquisition Corp,Nasdaq,Blank check (SPAC),Blank Checks,NV,2105838
 SUMAU,SUMA Acquisition Corp,Nasdaq,Blank check (SPAC),Blank Checks,NV,2105838
@@ -1467,7 +1466,6 @@ MED,MEDIFAST INC,NYSE,Consumer goods,Miscellaneous Food Preparations & Kindred P
 MKC,MCCORMICK & CO INC,NYSE,Consumer goods,Miscellaneous Food Preparations & Kindred Products,MD,63754
 MKC.V,MCCORMICK & CO INC,NYSE,Consumer goods,Miscellaneous Food Preparations & Kindred Products,MD,63754
 TWG,Top Wealth Group Holding Ltd,Nasdaq,Consumer goods,Miscellaneous Food Preparations & Kindred Products,,1978057
-UTZ,"Utz Brands, Inc.",NYSE,Consumer goods,Miscellaneous Food Preparations & Kindred Products,PA,1739566
 AXIL,"Axil Brands, Inc.",NYSE,Consumer goods,"Perfumes, Cosmetics & Other Toilet Preparations",CA,1718500
 BIOT,INSTINCT BIO TECHNICAL CO HOLDINGS INC.,Nasdaq,Consumer goods,"Perfumes, Cosmetics & Other Toilet Preparations",,2072188
 BIOTW,INSTINCT BIO TECHNICAL CO HOLDINGS INC.,Nasdaq,Consumer goods,"Perfumes, Cosmetics & Other Toilet Preparations",,2072188
@@ -1650,7 +1648,6 @@ TALO,TALOS ENERGY INC.,NYSE,Energy,Crude Petroleum & Natural Gas,TX,1724965
 TBN,Tamboran Resources Corp,NYSE,Energy,Crude Petroleum & Natural Gas,Australia,1997652
 TBNRL,Tamboran Resources Corp,OTC,Energy,Crude Petroleum & Natural Gas,Australia,1997652
 TPET,Trio Petroleum Corp,NYSE,Energy,Crude Petroleum & Natural Gas,FL,1898766
-TRLEF,Dune Oil Corp.,,Energy,Crude Petroleum & Natural Gas,,1648636
 TTE,TotalEnergies SE,NYSE,Energy,Crude Petroleum & Natural Gas,France,879764
 TTI,TETRA TECHNOLOGIES INC,NYSE,Energy,Crude Petroleum & Natural Gas,TX,844965
 TXO,"TXO Partners, L.P.",NYSE,Energy,Crude Petroleum & Natural Gas,TX,1559432
@@ -1682,7 +1679,6 @@ PTEN,PATTERSON UTI ENERGY INC,Nasdaq,Energy,Drilling Oil & Gas Wells,TX,889900
 RIG,Transocean Ltd.,NYSE,Energy,Drilling Oil & Gas Wells,Switzerland,1451505
 SDRL,SEADRILL Ltd,NYSE,Energy,Drilling Oil & Gas Wells,,1737706
 VAL,Valaris Ltd,NYSE,Energy,Drilling Oil & Gas Wells,,314808
-VAL.WT,Valaris Ltd,NYSE,Energy,Drilling Oil & Gas Wells,,314808
 KWR,QUAKER CHEMICAL CORP,NYSE,Energy,Miscellaneous Products Of  Petroleum & Coal,PA,81362
 VVV,VALVOLINE INC,NYSE,Energy,Miscellaneous Products Of  Petroleum & Coal,KY,1674910
 ATO,ATMOS ENERGY CORP,NYSE,Energy,Natural Gas Distribution,TX,731802
@@ -1703,7 +1699,6 @@ SRJN,SPIRE INC,NYSE,Energy,Natural Gas Distribution,MO,1126956
 UGP,ULTRAPAR HOLDINGS INC,NYSE,Energy,Natural Gas Distribution,Brazil,1094972
 VG,"Venture Global, Inc.",NYSE,Energy,Natural Gas Distribution,VA,2007855
 BIP,Brookfield Infrastructure Partners Inc.,NYSE,Energy,Natural Gas Transmisison & Distribution,NY,2155396
-BIPC,Brookfield Infrastructure Corp,NYSE,Energy,Natural Gas Transmisison & Distribution,NY,1788348
 CPK,CHESAPEAKE UTILITIES CORP,NYSE,Energy,Natural Gas Transmisison & Distribution,DE,19745
 CTRI,"Centuri Holdings, Inc.",NYSE,Energy,Natural Gas Transmisison & Distribution,AZ,1981599
 NEXT,NextDecade Corp,Nasdaq,Energy,Natural Gas Transmisison & Distribution,TX,1612720
@@ -2046,7 +2041,6 @@ MSSE,Morgan Stanley Ethereum Trust,NYSE,Finance & insurance,Commodity Contracts 
 NCIQ,Hashdex Nasdaq CME Crypto Index ETF,Nasdaq,Finance & insurance,Commodity Contracts Brokers & Dealers,,2031069
 NRR,Bitwise NEAR ETF,NYSE,Finance & insurance,Commodity Contracts Brokers & Dealers,CA,2067111
 OBTC,Osprey Bitcoin Trust,Nasdaq,Finance & insurance,Commodity Contracts Brokers & Dealers,FL,1767057
-OSOL,Osprey Solana Trust,,Finance & insurance,Commodity Contracts Brokers & Dealers,NY,1868282
 OUNZ,VanEck Merk Gold ETF,NYSE,Finance & insurance,Commodity Contracts Brokers & Dealers,NY,1546652
 PALL,abrdn Palladium ETF Trust,NYSE,Finance & insurance,Commodity Contracts Brokers & Dealers,PA,1459862
 PHYS,Sprott Physical Gold Trust,NYSE,Finance & insurance,Commodity Contracts Brokers & Dealers,"Ontario, Canada",1477049
@@ -2898,7 +2892,7 @@ LB,LandBridge Corp,NYSE,Finance & insurance,Oil Royalty Traders,TX,1995807
 MARPS,MARINE PETROLEUM TRUST,Nasdaq,Finance & insurance,Oil Royalty Traders,TX,62362
 MTR,MESA ROYALTY TRUST/TX,NYSE,Finance & insurance,Oil Royalty Traders,TX,313364
 NRT,NORTH EUROPEAN OIL ROYALTY TRUST,NYSE,Finance & insurance,Oil Royalty Traders,NH,72633
-PBT,PERMIAN BASIN ROYALTY TRUST,NYSE,Finance & insurance,Oil Royalty Traders,TX,319654
+PBT,"PBT Land & Minerals, Inc.",NYSE,Finance & insurance,Oil Royalty Traders,TX,2142855
 SBR,SABINE ROYALTY TRUST,NYSE,Finance & insurance,Oil Royalty Traders,TX,710752
 SJT,SAN JUAN BASIN ROYALTY TRUST,NYSE,Finance & insurance,Oil Royalty Traders,TX,319655
 TPL,Texas Pacific Land Corp,NYSE,Finance & insurance,Oil Royalty Traders,TX,1811074
@@ -3399,9 +3393,7 @@ BCRX,BIOCRYST PHARMACEUTICALS INC,Nasdaq,Health care,"Biological Products, (No D
 BDTX,"Black Diamond Therapeutics, Inc.",Nasdaq,Health care,"Biological Products, (No Diagnostic Substances)",MA,1701541
 BEAM,Beam Therapeutics Inc.,Nasdaq,Health care,"Biological Products, (No Diagnostic Substances)",MA,1745999
 BIIB,BIOGEN INC.,Nasdaq,Health care,"Biological Products, (No Diagnostic Substances)",MA,875045
-BKHA,"Vesicor Therapeutics Holdings, Inc.",Nasdaq,Health care,"Biological Products, (No Diagnostic Substances)",CA,2000775
-BKHAR,"Vesicor Therapeutics Holdings, Inc.",Nasdaq,Health care,"Biological Products, (No Diagnostic Substances)",CA,2000775
-BKHAU,"Vesicor Therapeutics Holdings, Inc.",Nasdaq,Health care,"Biological Products, (No Diagnostic Substances)",CA,2000775
+BKHA,"Vesicor Therapeutics Holdings, Inc.",,Health care,"Biological Products, (No Diagnostic Substances)",CA,2000775
 BNTX,BioNTech SE,Nasdaq,Health care,"Biological Products, (No Diagnostic Substances)",Germany,1776985
 BSEM,"BioStem Technologies, Inc.",Nasdaq,Health care,"Biological Products, (No Diagnostic Substances)",FL,1658678
 CABA,"Cabaletta Bio, Inc.",Nasdaq,Health care,"Biological Products, (No Diagnostic Substances)",PA,1759138
@@ -3643,7 +3635,6 @@ CURLF,"Curaleaf Holdings, Inc.",OTC,Health care,Medicinal Chemicals & Botanical 
 CWLXF,C21 Investments Inc.,OTC,Health care,Medicinal Chemicals & Botanical Products,,831609
 CYAN,CYANOTECH CORP,OTC,Health care,Medicinal Chemicals & Botanical Products,HI,768408
 DFTX,"Definium Therapeutics, Inc.",Nasdaq,Health care,Medicinal Chemicals & Botanical Products,NY,1813814
-DHGR,Devonian Health Group Inc.,,Health care,Medicinal Chemicals & Botanical Products,"Quebec, Canada",2000684
 DVHGF,Devonian Health Group Inc.,OTC,Health care,Medicinal Chemicals & Botanical Products,"Quebec, Canada",2000684
 FTLF,"FITLIFE BRANDS, INC.",Nasdaq,Health care,Medicinal Chemicals & Botanical Products,NE,1374328
 GLAS,Glass House Brands Inc.,NYSE,Health care,Medicinal Chemicals & Botanical Products,CA,1848731
@@ -3701,8 +3692,7 @@ MNESP,MSA Safety Inc,OTC,Health care,"Orthopedic, Prosthetic & Surgical Applianc
 MSA,MSA Safety Inc,NYSE,Health care,"Orthopedic, Prosthetic & Surgical Appliances & Supplies",PA,66570
 MYO,"MYOMO, INC.",NYSE,Health care,"Orthopedic, Prosthetic & Surgical Appliances & Supplies",MA,1369290
 NTRB,NutriBand Inc.,Nasdaq,Health care,"Orthopedic, Prosthetic & Surgical Appliances & Supplies",FL,1676047
-OPHI,CollPlant Biotechnologies Ltd,Nasdaq,Health care,"Orthopedic, Prosthetic & Surgical Appliances & Supplies",,1631487
-RBOT,Vicarious Surgical Inc.,OTC,Health care,"Orthopedic, Prosthetic & Surgical Appliances & Supplies",MA,1812173
+OPHI,OptiPhi Computing Ltd.,Nasdaq,Health care,"Orthopedic, Prosthetic & Surgical Appliances & Supplies",,1631487
 RGNT,REGENTIS BIOMATERIALS LTD.,NYSE,Health care,"Orthopedic, Prosthetic & Surgical Appliances & Supplies",,1912966
 SMTI,Sanara MedTech Inc.,Nasdaq,Health care,"Orthopedic, Prosthetic & Surgical Appliances & Supplies",TX,714256
 SNN,SMITH & NEPHEW PLC,NYSE,Health care,"Orthopedic, Prosthetic & Surgical Appliances & Supplies",,845982
@@ -4206,7 +4196,6 @@ RIGL,RIGEL PHARMACEUTICALS INC,Nasdaq,Health care,Pharmaceutical Preparations,CA
 RKTO,Rocket One Inc.,Nasdaq,Health care,Pharmaceutical Preparations,NJ,1711786
 RLFTY,MindMaze Therapeutics Holding SA,OTC,Health care,Pharmaceutical Preparations,,1854078
 RLMD,"RELMADA THERAPEUTICS, INC.",Nasdaq,Health care,Pharmaceutical Preparations,FL,1553643
-RLYB,"Avenzo Therapeutics, Inc.",Nasdaq,Health care,Pharmaceutical Preparations,CA,1739410
 RMTI,"ROCKWELL MEDICAL, INC.",Nasdaq,Health care,Pharmaceutical Preparations,MI,1041024
 RNA,"Atrium Therapeutics, Inc.",Nasdaq,Health care,Pharmaceutical Preparations,CA,2093101
 RNAC,"Cartesian Therapeutics, Inc.",Nasdaq,Health care,Pharmaceutical Preparations,MD,1453687
@@ -4302,7 +4291,7 @@ VKTX,"Viking Therapeutics, Inc.",Nasdaq,Health care,Pharmaceutical Preparations,
 VNDA,Vanda Pharmaceuticals Inc.,Nasdaq,Health care,Pharmaceutical Preparations,DC,1347178
 VOGX,"Vogenx, Inc.",Nasdaq,Health care,Pharmaceutical Preparations,NC,1903784
 VRCA,Verrica Pharmaceuticals Inc.,Nasdaq,Health care,Pharmaceutical Preparations,PA,1660334
-VRDN,"Viridian Therapeutics, Inc.DE",Nasdaq,Health care,Pharmaceutical Preparations,MA,1590750
+VRDN,"Viridian Therapeutics, Inc.\DE",Nasdaq,Health care,Pharmaceutical Preparations,MA,1590750
 VREOF,Vireo Growth Inc.,OTC,Health care,Pharmaceutical Preparations,MN,1771706
 VRTX,VERTEX PHARMACEUTICALS INC / MA,Nasdaq,Health care,Pharmaceutical Preparations,MA,875320
 VRXA,Veraxa Biotech AG - Post de-SPAC,Nasdaq,Health care,Pharmaceutical Preparations,,2079109
@@ -4928,7 +4917,6 @@ GWHTQ,"ESS Tech, Inc.",OTC,Industrial & manufacturing,"Miscellaneous Electrical 
 INBT,InoBat B.V.,,Industrial & manufacturing,"Miscellaneous Electrical Machinery, Equipment & Supplies",,2156068
 ITHR,"Intelithrive, Inc.",OTC,Industrial & manufacturing,"Miscellaneous Electrical Machinery, Equipment & Supplies",FL,1919191
 LASE,LASE Corp.,Nasdaq,Industrial & manufacturing,"Miscellaneous Electrical Machinery, Equipment & Supplies",FL,1807887
-LPNE,LiPower New Energy Holdings Ltd,,Industrial & manufacturing,"Miscellaneous Electrical Machinery, Equipment & Supplies",,2080577
 MVST,"Microvast Holdings, Inc.",Nasdaq,Industrial & manufacturing,"Miscellaneous Electrical Machinery, Equipment & Supplies",TX,1760689
 NEOV,NeoVolta Inc.,Nasdaq,Industrial & manufacturing,"Miscellaneous Electrical Machinery, Equipment & Supplies",CA,1748137
 NEOVW,NeoVolta Inc.,Nasdaq,Industrial & manufacturing,"Miscellaneous Electrical Machinery, Equipment & Supplies",CA,1748137
@@ -5045,7 +5033,6 @@ DSWL,DESWELL INDUSTRIES INC,Nasdaq,Industrial & manufacturing,"Plastics Products
 ENTG,ENTEGRIS INC,Nasdaq,Industrial & manufacturing,"Plastics Products, Nec",MA,1101302
 KRT,Karat Packaging Inc.,Nasdaq,Industrial & manufacturing,"Plastics Products, Nec",CA,1758021
 MYE,MYERS INDUSTRIES INC,NYSE,Industrial & manufacturing,"Plastics Products, Nec",OH,69488
-NCL,Northann Corp.,,Industrial & manufacturing,"Plastics Products, Nec",SC,1923780
 NWL,NEWELL BRANDS INC.,Nasdaq,Industrial & manufacturing,"Plastics Products, Nec",GA,814453
 SWIM,"Latham Group, Inc.",Nasdaq,Industrial & manufacturing,"Plastics Products, Nec",NY,1833197
 KRNT,Kornit Digital Ltd.,Nasdaq,Industrial & manufacturing,Printing Trades Machinery & Equipment,,1625791
@@ -5144,7 +5131,6 @@ LILA,Liberty Latin America Ltd.,Nasdaq,Media & telecom,Cable & Other Pay Televis
 LILAB,Liberty Latin America Ltd.,OTC,Media & telecom,Cable & Other Pay Television Services,CO,1712184
 LILAK,Liberty Latin America Ltd.,Nasdaq,Media & telecom,Cable & Other Pay Television Services,CO,1712184
 LILAP,Liberty Latin America Ltd.,Nasdaq,Media & telecom,Cable & Other Pay Television Services,CO,1712184
-NFTM,Buildablock Corp.,OTC,Media & telecom,Cable & Other Pay Television Services,FL,1345865
 OPTU,"Optimum Communications, Inc.",NYSE,Media & telecom,Cable & Other Pay Television Services,NY,1702780
 PAAI,"Paradium.AI, Inc.",NYSE,Media & telecom,Cable & Other Pay Television Services,NY,894871
 RCI,ROGERS COMMUNICATIONS INC,NYSE,Media & telecom,Cable & Other Pay Television Services,"Ontario, Canada",733099
@@ -5493,7 +5479,7 @@ NEM,NEWMONT Corp /DE/,NYSE,Mining & materials,Gold And Silver Ores,CO,1164727
 NEMCL,NEWMONT Corp /DE/,OTC,Mining & materials,Gold And Silver Ores,CO,1164727
 NEWP,NEW PACIFIC METALS CORP,NYSE,Mining & materials,Gold And Silver Ores,,1369085
 NFGC,New Found Gold Corp.,NYSE,Mining & materials,Gold And Silver Ores,,1840616
-NG,NOVAGOLD RESOURCES INC,NYSE,Mining & materials,Gold And Silver Ores,UT,1173420
+NG,NovaGold Corp,NYSE,Mining & materials,Gold And Silver Ores,UT,1173420
 NGLD,Nevada Canyon Gold Corp.,OTC,Mining & materials,Gold And Silver Ores,NV,1605481
 NMEX,NORTHERN MINERALS & EXPLORATION LTD.,OTC,Mining & materials,Gold And Silver Ores,TX,1415744
 NUMD,"Nu-Med Plus, Inc.",OTC,Mining & materials,Gold And Silver Ores,NY,1543637
@@ -5557,6 +5543,7 @@ LTBR,LIGHTBRIDGE Corp,Nasdaq,Mining & materials,Industrial Inorganic Chemicals,V
 LXU,"LSB INDUSTRIES, INC.",NYSE,Mining & materials,Industrial Inorganic Chemicals,OK,60714
 MTX,MINERALS TECHNOLOGIES INC,NYSE,Mining & materials,Industrial Inorganic Chemicals,NY,891014
 NL,"NLI HOLDINGS, INC.",NYSE,Mining & materials,Industrial Inorganic Chemicals,TX,72162
+NTH,Kensington Capital Acquisition Corp. VI,NYSE,Mining & materials,Industrial Inorganic Chemicals,NY,2102713
 STDN,"Standard Nuclear, Inc.",NYSE,Mining & materials,Industrial Inorganic Chemicals,TN,2086716
 TROX,Tronox Holdings plc,NYSE,Mining & materials,Industrial Inorganic Chemicals,CT,1530804
 VHI,VALHI INC /DE/,NYSE,Mining & materials,Industrial Inorganic Chemicals,TX,59255
@@ -5816,7 +5803,6 @@ CENX,CENTURY ALUMINUM CO,Nasdaq,Mining & materials,Primary Production Of  Alumin
 SDST,Stardust Power Inc.,OTC,Mining & materials,Primary Smelting & Refining Of  Nonferrous Metals,OK,1831979
 SDSTW,Stardust Power Inc.,OTC,Mining & materials,Primary Smelting & Refining Of  Nonferrous Metals,OK,1831979
 UAMY,UNITED STATES ANTIMONY CORP,NYSE,Mining & materials,Primary Smelting & Refining Of  Nonferrous Metals,TX,101538
-MERC,MERCER INTERNATIONAL INC.,Nasdaq,Mining & materials,Pulp Mills,"British Columbia, Canada",1333274
 MERCQ,MERCER INTERNATIONAL INC.,OTC,Mining & materials,Pulp Mills,"British Columbia, Canada",1333274
 RYAM,RAYONIER ADVANCED MATERIALS INC.,NYSE,Mining & materials,Pulp Mills,FL,1597672
 HWM,Howmet Aerospace Inc.,NYSE,Mining & materials,Rolling Drawing & Extruding Of  Nonferrous Metals,PA,4281
@@ -6002,6 +5988,7 @@ BLFBY,Balfour Beatty plc/ADR,OTC,Other,,NY,1506721
 BLHWF,BELIMO Holding AG/ADR,OTC,Other,,,2109234
 BLMOY,BELIMO Holding AG/ADR,OTC,Other,,,2109234
 BLW,BLACKROCK Ltd DURATION INCOME TRUST,NYSE,Other,,DE,1233681
+BMBOY,Grupo Bimbo SAB de CV,OTC,Other,,NY,1435771
 BME,BlackRock Health Sciences Trust,NYSE,Other,,DE,1314966
 BMEZ,BlackRock Health Sciences Term Trust,NYSE,Other,,DE,1785971
 BMN,BlackRock 2037 Municipal Target Term Trust,NYSE,Other,,DE,1832871
@@ -6389,6 +6376,7 @@ GONYF,GO Residential Real Estate Investment Trust,OTC,Other,,NY,2081438
 GPGCF,Great Pacific Gold Corp.,OTC,Other,,"British Columbia, Canada",1813241
 GPTGF,GPT Group/ADR,OTC,Other,,,2075474
 GRAPF,First Canadian Graphite Inc.,OTC,Other,,,1715272
+GRBMF,Grupo Bimbo SAB de CV,OTC,Other,,NY,1435771
 GRCPY,Canal Plus SA/ADR,OTC,Other,,NY,2063671
 GRF,"EAGLE CAPITAL GROWTH FUND, INC.",NYSE,Other,,WI,850027
 GRKZF,Greek Organisation of Football Prognostics S.A.,OTC,Other,,NY,1437462
@@ -6411,6 +6399,7 @@ HCXY,"Hercules Capital, Inc.",NYSE,Other,,CA,1280784
 HEMNF,Hemnet Group AB/ADR,OTC,Other,,Sweden,1915760
 HEQ,John Hancock Diversified Income Fund,NYSE,Other,,MA,1496749
 HERZ,"Herzfeld Credit Income Fund, Inc",Nasdaq,Other,,FL,880406
+HESAF,HERMES INTERNATIONAL S.C.A.,OTC,Other,,France,1436949
 HEXEY,Euronext Athens Holding S.A./ADR,OTC,Other,,NY,1577568
 HFRO,HIGHLAND OPPORTUNITIES & INCOME FUND,NYSE,Other,,TX,1710680
 HFRO.PA,HIGHLAND OPPORTUNITIES & INCOME FUND,NYSE,Other,,TX,1710680
@@ -6721,9 +6710,7 @@ NMRRY,"Nomura Real Estate Holdings, Inc./ADR",OTC,Other,,,2136706
 NMS,Nuveen Minnesota Quality Municipal Income Fund,NYSE,Other,,IL,1607997
 NMT,NUVEEN MASSACHUSETTS QUALITY MUNICIPAL INCOME FUND,NYSE,Other,,IL,897419
 NMZ,NUVEEN MUNICIPAL HIGH INCOME OPPORTUNITY FUND,NYSE,Other,,IL,1266585
-NMZ.RI,NUVEEN MUNICIPAL HIGH INCOME OPPORTUNITY FUND,NYSE,Other,,IL,1266585
 NNFSF,Nongfu Spring Co. Ltd./ADR,OTC,Other,,China,1834267
-NNRGF,Ninepoint Energy Fund,OTC,Other,,"Ontario, Canada",1951593
 NNWWF,North West Co Inc./ADR,OTC,Other,,NY,2073913
 NNY,NUVEEN NEW YORK MUNICIPAL INCOME FUND,NYSE,Other,,IL,818850
 NOFCF,NOF Corporation/ADR,OTC,Other,,,2108180
@@ -6915,7 +6902,6 @@ RDGMF,Ridgeline Minerals Corp,OTC,Other,,"British Columbia, Canada",1820025
 RECCY,Reece Limited/ADR,OTC,Other,,,2070570
 REECF,Reece Limited/ADR,OTC,Other,,,2070570
 RENGY,"Rengo Co., Ltd./ADR",OTC,Other,,,2092252
-REVFF,Gitennes Exploration Inc.,OTC,Other,,"British Columbia, Canada",1002366
 RFI,COHEN & STEERS TOTAL RETURN REALTY FUND INC,NYSE,Other,,NY,891290
 RFM,"RiverNorth Flexible Municipal Income Fund, Inc.",NYSE,Other,,FL,1790177
 RFMZ,"RiverNorth Flexible Municipal Income Fund II, Inc.",NYSE,Other,,FL,1817159
@@ -7298,7 +7284,7 @@ BKAMF,BROOKFIELD Corp /ON/,OTC,Real estate,Opeators Of  Nonresidential Buildings
 BKFAF,BROOKFIELD Corp /ON/,OTC,Real estate,Opeators Of  Nonresidential Buildings,"Ontario, Canada",1001085
 BKFDF,BROOKFIELD Corp /ON/,OTC,Real estate,Opeators Of  Nonresidential Buildings,"Ontario, Canada",1001085
 BKFOF,BROOKFIELD Corp /ON/,OTC,Real estate,Opeators Of  Nonresidential Buildings,"Ontario, Canada",1001085
-BN,BROOKFIELD Corp /ON/,NYSE,Real estate,Opeators Of  Nonresidential Buildings,"Ontario, Canada",1001085
+BN,Brookfield Corp Ltd.,NYSE,Real estate,Opeators Of  Nonresidential Buildings,NY,2161815
 BNH,BROOKFIELD Corp /ON/,NYSE,Real estate,Opeators Of  Nonresidential Buildings,"Ontario, Canada",1001085
 BNJ,BROOKFIELD Corp /ON/,NYSE,Real estate,Opeators Of  Nonresidential Buildings,"Ontario, Canada",1001085
 BRCFF,BROOKFIELD Corp /ON/,OTC,Real estate,Opeators Of  Nonresidential Buildings,"Ontario, Canada",1001085
@@ -7334,7 +7320,6 @@ BPYPN,Brookfield Property Partners L.P.,Nasdaq,Real estate,Real Estate,,1545772
 BPYPO,Brookfield Property Partners L.P.,Nasdaq,Real estate,Real Estate,,1545772
 BPYPP,Brookfield Property Partners L.P.,Nasdaq,Real estate,Real Estate,,1545772
 BXDC,Blackstone Digital Infrastructure Trust Inc.,NYSE,Real estate,Real Estate,NY,2100161
-CAPI,"CAPSTONE 72, INC.",,Real estate,Real Estate,OH,2066925
 CBRE,"CBRE GROUP, INC.",NYSE,Real estate,Real Estate,TX,1138118
 CHCI,"Comstock Holding Companies, Inc.",Nasdaq,Real estate,Real Estate,VA,1299969
 CIGI,Colliers International Group Inc.,Nasdaq,Real estate,Real Estate,"Ontario, Canada",913353
@@ -7781,7 +7766,6 @@ DLTH,DULUTH HOLDINGS INC.,Nasdaq,Retail & restaurants,Retail-Apparel & Accessory
 FBCD,"FBC Holding, Inc.",OTC,Retail & restaurants,Retail-Apparel & Accessory Stores,AZ,1370816
 JEM,707 Cayman Holdings Ltd.,Nasdaq,Retail & restaurants,Retail-Apparel & Accessory Stores,China,2018222
 JL,J-Long Group Ltd,Nasdaq,Retail & restaurants,Retail-Apparel & Accessory Stores,Hong Kong,1948436
-MW,"Tailored Brands, Inc. / DE",,Retail & restaurants,Retail-Apparel & Accessory Stores,NY,2045151
 TLYS,"TILLY'S, INC.",NYSE,Retail & restaurants,Retail-Apparel & Accessory Stores,CA,1524025
 VNCE,VINCE HOLDING CORP.,Nasdaq,Retail & restaurants,Retail-Apparel & Accessory Stores,NY,1579157
 ZUMZ,Zumiez Inc,Nasdaq,Retail & restaurants,Retail-Apparel & Accessory Stores,WA,1318008
@@ -7859,6 +7843,7 @@ CMG,CHIPOTLE MEXICAN GRILL INC,NYSE,Retail & restaurants,Retail-Eating  Places,C
 DIN,"Dine Brands Global, Inc.",NYSE,Retail & restaurants,Retail-Eating  Places,CA,49754
 DRI,DARDEN RESTAURANTS INC,NYSE,Retail & restaurants,Retail-Eating  Places,FL,940944
 EAT,"BRINKER INTERNATIONAL, INC",NYSE,Retail & restaurants,Retail-Eating  Places,TX,703351
+FDVS,Foodverse Holding Ltd,Nasdaq,Retail & restaurants,Retail-Eating  Places,,2074123
 FWRG,"First Watch Restaurant Group, Inc.",Nasdaq,Retail & restaurants,Retail-Eating  Places,FL,1789940
 GENK,"GEN Restaurant Group, Inc.",Nasdaq,Retail & restaurants,Retail-Eating  Places,CA,1891856
 GTIM,Good Times Restaurants Inc.,Nasdaq,Retail & restaurants,Retail-Eating  Places,CO,825324
@@ -8099,6 +8084,8 @@ SPXSF,Spirax-Sarco Engineering PLC/ADR,OTC,Services,American Depositary Receipts
 SRGBF,SURUGA BANK LTD/ADR/,OTC,Services,American Depositary Receipts,NY,95666
 THARY,Tharisa plc,OTC,Services,American Depositary Receipts,,2133810
 THFRF,Thai Union Group Public Co Limited/ADR,OTC,Services,American Depositary Receipts,NY,1562296
+THYCF,Taiheiyo Cement Corp,OTC,Services,American Depositary Receipts,Japan,1446689
+THYCY,Taiheiyo Cement Corp,OTC,Services,American Depositary Receipts,Japan,1446689
 TIHRF,Tharisa plc,OTC,Services,American Depositary Receipts,,2133810
 TUFBY,Thai Union Group Public Co Limited/ADR,OTC,Services,American Depositary Receipts,NY,1562296
 TUFUF,Thai Union Group Public Co Limited/ADR,OTC,Services,American Depositary Receipts,NY,1562296
@@ -8287,7 +8274,7 @@ CNDT,CONDUENT Inc,Nasdaq,Services,"Services-Business Services, Nec",NJ,1677703
 CNFN,CFN Enterprises Inc.,OTC,Services,"Services-Business Services, Nec",MT,1352952
 CNXC,Concentrix Corp,Nasdaq,Services,"Services-Business Services, Nec",CA,1803599
 CPAY,"CORPAY, INC.",NYSE,Services,"Services-Business Services, Nec",GA,1175454
-CREG,Smart Powerr Corp.,OTC,Services,"Services-Business Services, Nec",China,721693
+CREG,Smart Powerr Corp.,Nasdaq,Services,"Services-Business Services, Nec",China,721693
 CSGP,"COSTAR GROUP, INC.",Nasdaq,Services,"Services-Business Services, Nec",VA,1057352
 CTEV,Claritev Corp,NYSE,Services,"Services-Business Services, Nec",VA,1793229
 CURR,Currenc Group Inc.,Nasdaq,Services,"Services-Business Services, Nec",,1862935
@@ -8336,9 +8323,7 @@ LQDT,LIQUIDITY SERVICES INC,Nasdaq,Services,"Services-Business Services, Nec",MD
 LUCN,"Lucent, Inc.",OTC,Services,"Services-Business Services, Nec",CA,1726079
 LYFT,"Lyft, Inc.",Nasdaq,Services,"Services-Business Services, Nec",CA,1759509
 MA,Mastercard Inc,NYSE,Services,"Services-Business Services, Nec",NY,1141391
-MACI,Everli Global Holdings Inc.,Nasdaq,Services,"Services-Business Services, Nec",NY,2016221
-MACIU,Everli Global Holdings Inc.,Nasdaq,Services,"Services-Business Services, Nec",NY,2016221
-MACIW,Everli Global Holdings Inc.,Nasdaq,Services,"Services-Business Services, Nec",NY,2016221
+MACI,Everli Global Holdings Inc.,,Services,"Services-Business Services, Nec",NY,2016221
 MAX,"MediaAlpha, Inc.",NYSE,Services,"Services-Business Services, Nec",CA,1818383
 MBGL,Mobility Global Inc.,NYSE,Services,"Services-Business Services, Nec",VA,2090312
 MDCE,Medical Care Technologies Inc.,OTC,Services,"Services-Business Services, Nec",AZ,1404593
@@ -8609,7 +8594,6 @@ SSHT,SSHT S&T Group Ltd.,OTC,Services,Services-Management Consulting Services,Ne
 SUPX,SuperX AI Technology Ltd,Nasdaq,Services,Services-Management Consulting Services,,1897087
 THRC,"Havana Roasters Coffee Companies, Inc.",OTC,Services,Services-Management Consulting Services,FL,1409253
 TSSI,"TSS, Inc.",Nasdaq,Services,Services-Management Consulting Services,TX,1320760
-VCCG,V Capital Consulting Group Ltd,,Services,Services-Management Consulting Services,,2052443
 VDTA,Vertical Data Inc.,OTC,Services,Services-Management Consulting Services,NV,2033264
 WYGC,Wenyuan Group Corp.,OTC,Services,Services-Management Consulting Services,,723533
 YSGL,Yellowstone Group Ltd.,OTC,Services,Services-Management Consulting Services,,2071489
@@ -9010,7 +8994,7 @@ MU,MICRON TECHNOLOGY INC,Nasdaq,Technology,Semiconductors & Related Devices,ID,7
 MX,MAGNACHIP SEMICONDUCTOR Corp,NYSE,Technology,Semiconductors & Related Devices,,1325702
 MXL,"MAXLINEAR, INC",Nasdaq,Technology,Semiconductors & Related Devices,CA,1288469
 NA,Nano Labs Ltd,Nasdaq,Technology,Semiconductors & Related Devices,China,1872302
-NLST,NETLIST INC,OTC,Technology,Semiconductors & Related Devices,CA,1282631
+NLST,NETLIST INC,Nasdaq,Technology,Semiconductors & Related Devices,CA,1282631
 NVDA,NVIDIA CORP,Nasdaq,Technology,Semiconductors & Related Devices,CA,1045810
 NVEC,NVE CORP /NEW/,Nasdaq,Technology,Semiconductors & Related Devices,MN,724910
 NVTS,Navitas Semiconductor Corp,Nasdaq,Technology,Semiconductors & Related Devices,CA,1821769
@@ -9044,7 +9028,6 @@ STMEF,STMicroelectronics N.V.,OTC,Technology,Semiconductors & Related Devices,Ne
 SUNE,"SUNation Energy, Inc.",Nasdaq,Technology,Semiconductors & Related Devices,NY,22701
 SWKS,"SKYWORKS SOLUTIONS, INC.",Nasdaq,Technology,Semiconductors & Related Devices,CA,4127
 SYNA,SYNAPTICS Inc,Nasdaq,Technology,Semiconductors & Related Devices,CA,817720
-SYTN,Syntiant Corp.,,Technology,Semiconductors & Related Devices,CA,1718728
 TE,T1 Energy Inc.,NYSE,Technology,Semiconductors & Related Devices,TX,1992243
 TOYO,"TOYO Co., Ltd",Nasdaq,Technology,Semiconductors & Related Devices,,1985273
 TOYWF,"TOYO Co., Ltd",OTC,Technology,Semiconductors & Related Devices,,1985273
@@ -9079,6 +9062,8 @@ DAICW,"CID Holdco, Inc.",Nasdaq,Technology,Services-Computer Integrated Systems 
 DMRC,Digimarc Corp,Nasdaq,Technology,Services-Computer Integrated Systems Design,OR,2119322
 ECX,ECARX Holdings Inc.,Nasdaq,Technology,Services-Computer Integrated Systems Design,China,1861974
 ECXWW,ECARX Holdings Inc.,Nasdaq,Technology,Services-Computer Integrated Systems Design,China,1861974
+ELRY,"Elroy Air, Inc.",Nasdaq,Technology,Services-Computer Integrated Systems Design,NY,2088805
+ELRYW,"Elroy Air, Inc.",Nasdaq,Technology,Services-Computer Integrated Systems Design,NY,2088805
 ENRD,Einride AB,Nasdaq,Technology,Services-Computer Integrated Systems Design,,2095096
 ENRDW,Einride AB,Nasdaq,Technology,Services-Computer Integrated Systems Design,,2095096
 FUSE,Fusemachines Inc.,Nasdaq,Technology,Services-Computer Integrated Systems Design,FL,2033383
@@ -9091,9 +9076,9 @@ GRHI,"GOLD ROCK HOLDINGS, INC.",OTC,Technology,Services-Computer Integrated Syst
 HCTI,"Healthcare Triangle, Inc.",OTC,Technology,Services-Computer Integrated Systems Design,CA,1839285
 IONQ,"IonQ, Inc.",NYSE,Technology,Services-Computer Integrated Systems Design,MD,1824920
 IOT,Samsara Inc.,NYSE,Technology,Services-Computer Integrated Systems Design,CA,1642896
-IPXG,Inflection Point Acquisition Corp. VII,Nasdaq,Technology,Services-Computer Integrated Systems Design,NY,2088805
-IPXGU,Inflection Point Acquisition Corp. VII,Nasdaq,Technology,Services-Computer Integrated Systems Design,NY,2088805
-IPXGW,Inflection Point Acquisition Corp. VII,Nasdaq,Technology,Services-Computer Integrated Systems Design,NY,2088805
+IPXG,"Elroy Air, Inc.",Nasdaq,Technology,Services-Computer Integrated Systems Design,NY,2088805
+IPXGU,"Elroy Air, Inc.",Nasdaq,Technology,Services-Computer Integrated Systems Design,NY,2088805
+IPXGW,"Elroy Air, Inc.",Nasdaq,Technology,Services-Computer Integrated Systems Design,NY,2088805
 JKHY,JACK HENRY & ASSOCIATES INC,Nasdaq,Technology,Services-Computer Integrated Systems Design,MO,779152
 KD,"Kyndryl Holdings, Inc.",NYSE,Technology,Services-Computer Integrated Systems Design,NY,1867072
 KDK,"Kodiak AI, Inc.",Nasdaq,Technology,Services-Computer Integrated Systems Design,CA,1853138
@@ -9117,10 +9102,11 @@ RIME,"Algorhythm Holdings, Inc.",Nasdaq,Technology,Services-Computer Integrated 
 RZAI,ROZE AI INC.,Nasdaq,Technology,Services-Computer Integrated Systems Design,,2075335
 SAIC,Science Applications International Corp,Nasdaq,Technology,Services-Computer Integrated Systems Design,VA,1571123
 SEII,SHARING ECONOMY INTERNATIONAL INC.,OTC,Technology,Services-Computer Integrated Systems Design,MI,819926
-SLE,"Super League Enterprise, Inc.",Nasdaq,Technology,Services-Computer Integrated Systems Design,CA,1621672
+SLE,"Superplanet, Inc.",Nasdaq,Technology,Services-Computer Integrated Systems Design,CA,1621672
 SMRT,"SmartRent, Inc.",NYSE,Technology,Services-Computer Integrated Systems Design,AZ,1837014
 STEM,"STEM, INC.",NYSE,Technology,Services-Computer Integrated Systems Design,TX,1758766
 SUNI,SUN,OTC,Technology,Services-Computer Integrated Systems Design,WA,2070845
+SUPA,"Superplanet, Inc.",Nasdaq,Technology,Services-Computer Integrated Systems Design,CA,1621672
 TLS,TELOS CORP,Nasdaq,Technology,Services-Computer Integrated Systems Design,VA,320121
 UIS,UNISYS CORP,NYSE,Technology,Services-Computer Integrated Systems Design,PA,746838
 VEEA,VEEA INC.,Nasdaq,Technology,Services-Computer Integrated Systems Design,NY,1840317
@@ -9139,7 +9125,6 @@ APLD,Applied Digital Corp.,Nasdaq,Technology,Services-Computer Processing & Data
 ATHM,Autohome Inc.,NYSE,Technology,Services-Computer Processing & Data Preparation,,1527636
 AUUD,AUDDIA INC.,Nasdaq,Technology,Services-Computer Processing & Data Preparation,CO,1554818
 AVAI,"AVAI BIO, INC.",OTC,Technology,Services-Computer Processing & Data Preparation,NV,1740797
-BDI,"Blockfusion Digital Infrastructure, Inc.",,Technology,Services-Computer Processing & Data Preparation,NY,2097508
 BHIC,"BioScience Health Innovations, Inc.",OTC,Technology,Services-Computer Processing & Data Preparation,UT,1784440
 BILI,Bilibili Inc.,Nasdaq,Technology,Services-Computer Processing & Data Preparation,,1723690
 BIRD,"Smartbird, Inc.",Nasdaq,Technology,Services-Computer Processing & Data Preparation,CA,1653909
@@ -9404,6 +9389,7 @@ SOUD,Hacker Interstellar Inc.,,Technology,"Services-Computer Programming, Data P
 SPCX,SPACE EXPLORATION TECHNOLOGIES CORP,Nasdaq,Technology,"Services-Computer Programming, Data Processing, Etc.",TX,1181412
 SRAD,Sportradar Group AG,Nasdaq,Technology,"Services-Computer Programming, Data Processing, Etc.",Switzerland,1836470
 SST,"System1, Inc.",NYSE,Technology,"Services-Computer Programming, Data Processing, Etc.",CA,1805833
+SSTO,"System1, Inc.",,Technology,"Services-Computer Programming, Data Processing, Etc.",CA,1805833
 SSTPW,"System1, Inc.",OTC,Technology,"Services-Computer Programming, Data Processing, Etc.",CA,1805833
 TBLA,Taboola.com Ltd.,Nasdaq,Technology,"Services-Computer Programming, Data Processing, Etc.",NY,1840502
 TEAD,Teads Holding Co.,Nasdaq,Technology,"Services-Computer Programming, Data Processing, Etc.",NY,1454938
@@ -9450,6 +9436,7 @@ ALSAF,Alpha Star Acquisition Corp,OTC,Technology,Services-Prepackaged Software,N
 ALSTF,Alpha Star Acquisition Corp,OTC,Technology,Services-Prepackaged Software,NY,1865111
 ALSUF,Alpha Star Acquisition Corp,OTC,Technology,Services-Prepackaged Software,NY,1865111
 ALSWF,Alpha Star Acquisition Corp,OTC,Technology,Services-Prepackaged Software,NY,1865111
+ALZZ,ALGOBIZZ Ltd,,Technology,Services-Prepackaged Software,,2136084
 AMPL,"Amplitude, Inc.",Nasdaq,Technology,Services-Prepackaged Software,CA,1866692
 AMST,Amesite Inc.,Nasdaq,Technology,Services-Prepackaged Software,MI,1807166
 ANT,"Anthropic, PBC",Nasdaq,Technology,Services-Prepackaged Software,CA,2130357
@@ -9474,7 +9461,7 @@ BDAI,"Biddance AI Systems, Inc.",Nasdaq,Technology,Services-Prepackaged Software
 BEAG,Bold Eagle Acquisition Corp.,Nasdaq,Technology,Services-Prepackaged Software,NY,1852207
 BEAGR,Bold Eagle Acquisition Corp.,Nasdaq,Technology,Services-Prepackaged Software,NY,1852207
 BEAGU,Bold Eagle Acquisition Corp.,Nasdaq,Technology,Services-Prepackaged Software,NY,1852207
-BFLR,"FingerMotion, Inc.",Nasdaq,Technology,Services-Prepackaged Software,FL,1602409
+BFLR,"BLUEFLARE, INC.",Nasdaq,Technology,Services-Prepackaged Software,FL,1602409
 BILL,"BILL Holdings, Inc.",NYSE,Technology,Services-Prepackaged Software,CA,1786352
 BKYI,BIO KEY INTERNATIONAL INC,Nasdaq,Technology,Services-Prepackaged Software,NJ,1019034
 BL,"BLACKLINE, INC.",Nasdaq,Technology,Services-Prepackaged Software,CA,1666134
@@ -9532,7 +9519,6 @@ DUOT,"DUOS TECHNOLOGIES GROUP, INC.",Nasdaq,Technology,Services-Prepackaged Soft
 EAXR,"Ealixir, Inc.",OTC,Technology,Services-Prepackaged Software,FL,832370
 EBZT,"Everything Blockchain, Inc.",OTC,Technology,Services-Prepackaged Software,FL,1730869
 EGAN,EGAIN Corp,Nasdaq,Technology,Services-Prepackaged Software,CA,1066194
-ENT,"ENTRATA, INC.",,Technology,Services-Prepackaged Software,UT,2028464
 ESTC,Elastic N.V.,NYSE,Technology,Services-Prepackaged Software,CA,1707753
 EVCM,EverCommerce Inc.,Nasdaq,Technology,Services-Prepackaged Software,CO,1853145
 EXFY,"Expensify, Inc.",Nasdaq,Technology,Services-Prepackaged Software,CA,1476840
@@ -9543,7 +9529,7 @@ FDCT,"FDCTECH, INC.",OTC,Technology,Services-Prepackaged Software,CA,1722731
 FIEE,"FiEE, Inc.",Nasdaq,Technology,Services-Prepackaged Software,,1467761
 FIG,"Figma, Inc.",NYSE,Technology,Services-Prepackaged Software,CA,1579878
 FMTOF,Femto Technologies Inc.,OTC,Technology,Services-Prepackaged Software,"British Columbia, Canada",1888151
-FNGR,"FingerMotion, Inc.",Nasdaq,Technology,Services-Prepackaged Software,FL,1602409
+FNGR,"BLUEFLARE, INC.",Nasdaq,Technology,Services-Prepackaged Software,FL,1602409
 FROG,JFrog Ltd,Nasdaq,Technology,Services-Prepackaged Software,CA,1800667
 FRSH,Freshworks Inc.,Nasdaq,Technology,Services-Prepackaged Software,CA,1544522
 FRSX,Foresight Autonomous Holdings Ltd.,Nasdaq,Technology,Services-Prepackaged Software,Israel,1691221
@@ -9738,7 +9724,6 @@ VRNS,VARONIS SYSTEMS INC,Nasdaq,Technology,Services-Prepackaged Software,FL,1361
 VTEX,VTEX,NYSE,Technology,Services-Prepackaged Software,Cayman Islands,1793663
 VWAV,"VisionWave Holdings, Inc.",Nasdaq,Technology,Services-Prepackaged Software,CA,2038439
 VWAVW,"VisionWave Holdings, Inc.",Nasdaq,Technology,Services-Prepackaged Software,CA,2038439
-WBSR,Webstar Technology Group Inc.,OTC,Technology,Services-Prepackaged Software,FL,1645155
 WCT,Wellchange Holdings Co Ltd,Nasdaq,Technology,Services-Prepackaged Software,China,1990251
 WFCF,"Where Food Comes From, Inc.",Nasdaq,Technology,Services-Prepackaged Software,CO,1360565
 WIMI,WiMi Hologram Cloud Inc.,Nasdaq,Technology,Services-Prepackaged Software,,1770088
@@ -9872,7 +9857,7 @@ NCT,Intercont (Cayman) Ltd,Nasdaq,Transportation,Deep Sea Foreign Transportation
 NMM,Navios Maritime Partners L.P.,NYSE,Transportation,Deep Sea Foreign Transportation Of  Freight,,1415921
 NMPGY,Navios Maritime Holdings Inc.,OTC,Transportation,Deep Sea Foreign Transportation Of  Freight,Monaco,1333172
 NMPRY,Navios Maritime Holdings Inc.,OTC,Transportation,Deep Sea Foreign Transportation Of  Freight,Monaco,1333172
-NVGS,Navigator Holdings Ltd.,NYSE,Transportation,Deep Sea Foreign Transportation Of  Freight,United Kingdom,1581804
+NVGS,Navigator Gas plc,NYSE,Transportation,Deep Sea Foreign Transportation Of  Freight,,2152859
 PANL,Pangaea Logistics Solutions Ltd.,Nasdaq,Transportation,Deep Sea Foreign Transportation Of  Freight,RI,1606909
 PSHG,Performance Shipping Inc.,Nasdaq,Transportation,Deep Sea Foreign Transportation Of  Freight,,1481241
 PXS,Pyxis Tankers Inc.,Nasdaq,Transportation,Deep Sea Foreign Transportation Of  Freight,Greece,1640043
@@ -9949,8 +9934,6 @@ SNDR,"Schneider National, Inc.",NYSE,Transportation,Trucking (No Local),WI,16920
 ULH,"UNIVERSAL LOGISTICS HOLDINGS, INC.",Nasdaq,Transportation,Trucking (No Local),MI,1308208
 WERN,WERNER ENTERPRISES INC,Nasdaq,Transportation,Trucking (No Local),NE,793074
 BILPF,Brookfield Infrastructure Partners L.P.,OTC,Transportation,Water Transportation,,1406234
-BIP.PA,Brookfield Infrastructure Partners L.P.,NYSE,Transportation,Water Transportation,,1406234
-BIP.PB,Brookfield Infrastructure Partners L.P.,NYSE,Transportation,Water Transportation,,1406234
 BIPF.PA,Brookfield Infrastructure Partners L.P.,NYSE,Transportation,Water Transportation,,1406234
 BIPF.PB,Brookfield Infrastructure Partners L.P.,NYSE,Transportation,Water Transportation,,1406234
 BIPH,Brookfield Infrastructure Partners L.P.,NYSE,Transportation,Water Transportation,,1406234
@@ -10194,6 +10177,7 @@ OPAL,OPAL Fuels Inc.,Nasdaq,Utilities,Gas & Other Services Combined,MA,1842279
 SRE,SEMPRA,NYSE,Utilities,Gas & Other Services Combined,CA,1032208
 SREA,SEMPRA,NYSE,Utilities,Gas & Other Services Combined,CA,1032208
 UGI,UGI CORP /PA/,NYSE,Utilities,Gas & Other Services Combined,PA,884614
+AGXI,Athena Technology Acquisition Corp. II,Nasdaq,Utilities,Hazardous Waste Management,NY,1882198
 ATEK,Athena Technology Acquisition Corp. II,OTC,Utilities,Hazardous Waste Management,NY,1882198
 ATEKU,Athena Technology Acquisition Corp. II,OTC,Utilities,Hazardous Waste Management,NY,1882198
 ATEKW,Athena Technology Acquisition Corp. II,OTC,Utilities,Hazardous Waste Management,NY,1882198
@@ -10227,7 +10211,7 @@ AWR,AMERICAN STATES WATER CO,NYSE,Utilities,Water Supply,CA,1056903
 CDZI,CADIZ INC,Nasdaq,Utilities,Water Supply,CA,727273
 CDZIP,CADIZ INC,Nasdaq,Utilities,Water Supply,CA,727273
 CWCO,Consolidated Water Co. Ltd.,Nasdaq,Utilities,Water Supply,,928340
-CWT,CALIFORNIA WATER SERVICE GROUP,NYSE,Utilities,Water Supply,CA,1035201
+CWT,Watermark Utilities,NYSE,Utilities,Water Supply,CA,1035201
 GWRS,"Global Water Resources, Inc.",Nasdaq,Utilities,Water Supply,AZ,1434728
 HTO,H2O AMERICA,Nasdaq,Utilities,Water Supply,CA,766829
 HTOEU,H2O AMERICA,Nasdaq,Utilities,Water Supply,CA,766829
@@ -10336,7 +10320,6 @@ TLIH,Ten-League International Holdings Ltd,Nasdaq,Wholesale,"Wholesale-Machinery
 WLFC,WILLIS LEASE FINANCE CORP,Nasdaq,Wholesale,"Wholesale-Machinery, Equipment & Supplies",FL,1018164
 ACCH,ACCENDRA HEALTH INC/VA/,OTC,Wholesale,"Wholesale-Medical, Dental & Hospital Equipment & Supplies",VA,75252
 ACH,ACCENDRA HEALTH INC/VA/,,Wholesale,"Wholesale-Medical, Dental & Hospital Equipment & Supplies",VA,75252
-HCPC,HengHong Technology Inc.,,Wholesale,"Wholesale-Medical, Dental & Hospital Equipment & Supplies",China,2050020
 HSIC,HENRY SCHEIN INC,Nasdaq,Wholesale,"Wholesale-Medical, Dental & Hospital Equipment & Supplies",NY,1000228
 GDC,GD Culture Group Ltd,Nasdaq,Wholesale,Wholesale-Metals & Minerals (No Petroleum),NJ,1641398
 MTWO,"M2i Global, Inc.",OTC,Wholesale,Wholesale-Metals & Minerals (No Petroleum),NV,1753373
