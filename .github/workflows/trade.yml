@@ -19,6 +19,11 @@ concurrency:
   group: goldminebot
   cancel-in-progress: false
 
+# Two jobs side by side:
+#   trade       = paper money (practice), exactly as before
+#   trade-live  = REAL money. Uses its own keys and its own settings (the app's "Real money" page).
+#                 Does nothing until you add the ALPACA_LIVE_KEY / ALPACA_LIVE_SECRET secrets
+#                 AND turn real money on in the app. Hard ceilings: the LIVE_CAP_* variables below.
 jobs:
   trade:
     runs-on: ubuntu-latest
@@ -47,3 +52,28 @@ jobs:
           REWARD_RISK: ${{ vars.REWARD_RISK }}
           MAX_STOP_PCT: ${{ vars.MAX_STOP_PCT }}
           MOMENTUM_MIN_GAIN_PCT: ${{ vars.MOMENTUM_MIN_GAIN_PCT }}
+
+  trade-live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Run real-money bot
+        run: python bot.py
+        env:
+          PAPER: "false"
+          ALPACA_KEY: ${{ secrets.ALPACA_LIVE_KEY }}
+          ALPACA_SECRET: ${{ secrets.ALPACA_LIVE_SECRET }}
+          SHEET_WEBHOOK_URL: ${{ secrets.SHEET_WEBHOOK_URL }}
+          SHEET_TOKEN: ${{ secrets.SHEET_TOKEN }}
+          BOT_SOURCE: ${{ inputs.source || 'schedule' }}
+          # Hard ceilings for real money. The app can set lower limits, never higher.
+          # Change them only here: GitHub > Settings > Secrets and variables > Actions > Variables.
+          LIVE_CAP_PER_TRADE: ${{ vars.LIVE_CAP_PER_TRADE }}
+          LIVE_CAP_DAILY_LOSS: ${{ vars.LIVE_CAP_DAILY_LOSS }}
+          LIVE_CAP_TRADES: ${{ vars.LIVE_CAP_TRADES }}
+          LIVE_CAP_OPEN: ${{ vars.LIVE_CAP_OPEN }}
